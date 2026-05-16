@@ -1,0 +1,120 @@
+using Content.Server.Ghost.Components;
+using Content.Server.Popups;
+using Content.Shared.Examine;
+using Content.Shared.Ghost;
+using Content.Shared.Interaction;
+using Content.Shared.Movement.Pulling.Components;
+using Content.Shared.Movement.Pulling.Systems;
+using Robust.Shared.Physics;
+using Robust.Shared.Physics.Components;
+using Robust.Shared.Physics.Systems;
+using Robust.Shared.Player;
+using System.Numerics;
+
+namespace Content.Server.Warps;
+
+public sealed class WarperSystem : EntitySystem
+{
+    [Dependency] private readonly PopupSystem _popupSystem = default!;
+    [Dependency] private readonly SharedMapSystem _mapSystem = default!;
+    [Dependency] private readonly SharedPhysicsSystem _physics = default!;
+    [Dependency] private readonly WarpPointSystem _warpPointSystem = default!;
+    [Dependency] private readonly SharedTransformSystem _sharedTransform = default!;
+    [Dependency] private readonly PullingSystem _pullingSystem = default!;
+
+    public override void Initialize()
+    {
+        base.Initialize();
+        SubscribeLocalEvent<WarperComponent, InteractHandEvent>(OnInteractHand);
+        SubscribeLocalEvent<WarperComponent, ActivateInWorldEvent>(OnActivateInWorld);
+        SubscribeLocalEvent<WarperComponent, ExaminedEvent>(OnExamined);
+    }
+
+    private void OnInteractHand(EntityUid uid, WarperComponent component, InteractHandEvent args)
+    {
+        TryWarpUser(uid, component, args.User, args.Target);
+    }
+
+    private void OnActivateInWorld(EntityUid uid, WarperComponent component, ActivateInWorldEvent args)
+    {
+        // #Misfits Change /Fix/: support hotkey world activation so E triggers ladder warps too.
+        if (TryWarpUser(uid, component, args.User, args.Target))
+            args.Handled = true;
+    }
+
+    private void OnExamined(EntityUid uid, WarperComponent component, ExaminedEvent args)
+    {
+        if (!args.IsInDetailsRange)
+            return;
+
+        if (!TryComp(args.Examiner, out GhostComponent? ghost) || ghost.CanGhostInteract)
+            return;
+
+        // #Misfits Change /Fix/: regular ghosts cannot hand-interact, so let close-range examine traverse ladders.
+        TryWarpUser(uid, component, args.Examiner, uid);
+    }
+
+    private bool TryWarpUser(EntityUid uid, WarperComponent component, EntityUid user, EntityUid target)
+    {
+        if (component.ID is null)
+        {
+            Log.Debug("Warper has no destination");
+            _popupSystem.PopupEntity(Loc.GetString("warper-goes-nowhere", ("warper", target)), user, Filter.Entities(user), true);
+            return false;
+        }
+
+        var dest = _warpPointSystem.FindWarpPoint(component.ID);
+        if (dest is null)
+        {
+            Log.Debug($"Warp destination '{component.ID}' not found");
+            _popupSystem.PopupEntity(Loc.GetString("warper-goes-nowhere", ("warper", target)), user, Filter.Entities(user), true);
+            return false;
+        }
+
+        TryComp(dest.Value, out TransformComponent? destXform);
+        if (destXform is null)
+        {
+            Log.Debug($"Warp destination '{component.ID}' has no transform");
+            _popupSystem.PopupEntity(Loc.GetString("warper-goes-nowhere", ("warper", target)), user, Filter.Entities(user), true);
+            return false;
+        }
+
+        // Check that the destination map is initialized and return unless in aghost mode.
+        var destMap = destXform.MapID;
+        if (!_mapSystem.MapExists(destMap) || !_mapSystem.IsInitialized(destMap) || _mapSystem.IsPaused(destMap))
+        {
+            if (!HasComp<GhostComponent>(user))
+            {
+                // Normal ghosts cannot interact, so if we're here this is already an admin ghost.
+                Log.Debug($"Player tried to warp to '{component.ID}', which is not on a running map");
+                _popupSystem.PopupEntity(Loc.GetString("warper-goes-nowhere", ("warper", target)), user, Filter.Entities(user), true);
+                return false;
+            }
+        }
+
+        // Forge-Change-Start
+        if (TryComp(user, out PullerComponent? puller) && puller.Pulling != null)
+        {
+            var pullerItem = puller.Pulling.Value;
+            _sharedTransform.SetCoordinates(pullerItem, destXform.Coordinates);
+            _sharedTransform.AttachToGridOrMap(pullerItem);
+            _sharedTransform.SetCoordinates(user, destXform.Coordinates);
+            _sharedTransform.AttachToGridOrMap(user);
+            _pullingSystem.TryStartPull(user, pullerItem); // Throws a client error, not critical but unpleasant.
+        }
+
+        else
+        {
+            _sharedTransform.SetCoordinates(user, destXform.Coordinates);
+            _sharedTransform.AttachToGridOrMap(user);
+        }
+
+        if (HasComp<PhysicsComponent>(user))
+        {
+            _physics.SetLinearVelocity(user, Vector2.Zero);
+        }
+        // Forge-Change-End
+
+        return true;
+    }
+}

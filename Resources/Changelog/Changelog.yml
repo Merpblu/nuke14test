@@ -1,0 +1,5181 @@
+Entries:
+- author: Misfits
+  changes:
+    - message: >-
+        Merge of all CF and N14. Misfits has done upstream merges with English
+        localization of mostly all playable content. This is a huge change and
+        there are likely to be many bugs, so please report them if you find
+        them. The changelog will be updated as more changes are made, but for
+        now this is the main one. Please note that this is not the final merge,
+        there will be more merges in the future as we continue to work on the
+        project.
+      type: Fix
+  id: 5605
+  time: '2026-03-04T03:23:53.0000000+00:00'
+  url: >-
+    https://github.com/Misfit-Sanctuary/nuclear-14/commit/74991fd1a0c05bb0acd78bc1eb45f1120b422a0c
+- author: Cythisiax
+  changes:
+    - type: Add
+      message: Ruleset adjustments
+    - type: Fix
+      message: Github actions python
+    - type: Tweak
+      message: Rulesets, same.
+  id: 2
+  time: '2026-03-04T18:02:32.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/18
+- author: Cythisiax
+  changes:
+    - type: Add
+      message: Fallout relevant tips, removed diarrhea.
+    - type: Fix
+      message: >-
+        Rulesets and their 94538 paths. Need consolidation on some of this
+        nonsense.
+  id: 3
+  time: '2026-03-04T18:17:41.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/19
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: Just fixed ruleset path /Resource. Added _Misfits folder for future.
+  id: 4
+  time: '2026-03-04T18:30:35.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/20
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Going to be a lot of these changes as things go on. More RU > EN
+        translations.
+  id: 5
+  time: '2026-03-04T19:10:53.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/21
+- author: Cythisiax
+  changes: []
+  id: 5606
+  time: '2026-03-05T11:22:27.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/22
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        Found more RU, did more EN translation. Adjusted MOTD befitting
+        "Wendover", and set welcoming to "Misfits Nuclear Wasteland",
+  id: 5607
+  time: '2026-03-05T17:00:24.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/24
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        Found more RU, did more EN translation. Adjusted MOTD befitting
+        "Wendover", and set welcoming to "Misfits Nuclear Wasteland",
+  id: 5608
+  time: '2026-03-05T18:28:49.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/27
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        More Russian translation, adjusted localization edit of Wendover into
+        Resources/Misfits/Maps, similar applied to Prototypes.
+  id: 5609
+  time: '2026-03-06T00:25:44.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/28
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: ' '
+  id: 5610
+  time: '2026-03-06T10:44:44.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/29
+- author: Cythisiax
+  changes:
+    - type: Add
+      message: Synthetics - Mr. Handy, Gutsy, Securitron, Protectron
+    - type: Fix
+      message: Removed physicsmap & movedgrids vars on (all) Wendover.yml.
+  id: 5611
+  time: '2026-03-06T17:56:37.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/30
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        Super Mutant species- full body, organs, parts, species prototype,
+        displacement RSI, and custom sprite textures. Current non-mutie sprites
+        do not width stretch to arms, but only length. Weird headplacement for
+        now. Will just copy and edit 32x32 sprites into 32x48 for SM future. Or
+        something else.
+    - type: Add
+      message: >-
+        Super Mutant job role, department, faction, localization (job name,
+        description, supervisor).
+    - type: Add
+      message: >-
+        ClothingScale field on SlotDisplacementData for per-species clothing
+        size scaling.
+    - type: Add
+      message: >-
+        Client-side clothing scale application from displacement data in
+        ClientClothingSystem.
+    - type: Add
+      message: >-
+        BorgHands component & system (replaces HandsFill workaround for borg
+        chassis).
+    - type: Tweak
+      message: >-
+        Late-join and profile editor department labels no longer append "jobs"
+        suffix.
+    - type: Tweak
+      message: >-
+        HandsFillSystem no longer skips spawning items with empty/tilde IDs —
+        simplified null check.
+    - type: Fix
+      message: >-
+        Replaced deprecated HandsFill empty-hand hack on base borg chassis with
+        proper BorgHands component.
+  id: 5612
+  time: '2026-03-06T22:44:01.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/31
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        HideWithoutWhitelist field on JobPrototype - jobs flagged with this are
+        completely hidden from late-join and lobby UI for non-whitelisted
+        players.
+    - type: Add
+      message: >-
+        Synthetics and Super Mutant jobs now use hideWithoutWhitelist
+        (whitelist-gated visibility).
+    - type: Add
+      message: FEVMutants department for Super Mutants, separate from Robots.
+    - type: Add
+      message: >-
+        Language trait category and new speech traits locale (Latin Language,
+        Polyglot).
+    - type: Add
+      message: >-
+        Misfits guidebook override - rules entry now points to Misfits server
+        rules XML.
+    - type: Add
+      message: >-
+        Misfits guidebook locale overrides (rules → "Wiki", nuclear14 →
+        "Misfits: Nuclear Wasteland").
+    - type: Tweak
+      message: >-
+        Renamed "Synthetics" department to "Robots"; added weight -100 to both
+        Robots and FEVMutants departments.
+    - type: Tweak
+      message: >-
+        Renamed all "Midwest BoS" / "MBoS" / "bos" references to "Brotherhood of
+        Steel" across job names, descriptions, access levels, headset channels,
+        ghost roles, traits, loadout kits, clothing/armor/helmet entity names,
+        encryption keys, flags, guidebooks, and the Wendover map.
+    - type: Tweak
+      message: >-
+        Renamed lathe category "Ammo box" to "Ammunition Boxes" (consolidated
+        duplicate locale entry).
+    - type: Tweak
+      message: Filled in empty psi-trait descriptions (LowPotential, HighPotential).
+    - type: Tweak
+      message: >-
+        Server rules XML rewritten with Vault-Tec terminal theme for both
+        Misfits and Nuclear14 rulesets.
+    - type: Tweak
+      message: >-
+        Capitalized and standardized file-renamed marker textures (Prisoner,
+        Serf, Slave PNGs).
+    - type: Fix
+      message: >-
+        Removed ~30 unused/orphaned locale files (nyanotrasen, robust-toolbox,
+        deltav, station-goal, ghouls, disabilities, etc.) that had no matching
+        prototypes.
+  id: 5613
+  time: '2026-03-06T23:47:31.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/32
+- author: Cythisiax
+  changes:
+    - type: Add
+      message: >-
+        Added species whitelist system (WhitelistRequired, RestrictedJobs,
+        JobWhitelistUnlock, Order, RestrictedCustomization) to SpeciesPrototype
+        with job restriction enforcement in character editor and late-join
+    - type: Add
+      message: Added Robot as a new Misfits species prototype
+    - type: Add
+      message: Added Misfits lobby background prototype and texture (1920x1080PSB)
+    - type: Add
+      message: Added wood door recipes and construction graph nodes for N14
+    - type: Add
+      message: Added loadout locale entries for Duffel and Satchel categories
+    - type: Add
+      message: >-
+        Added numerous localization files for Misfits and Nuclear14 content
+        (clothing, structures, weapons, furniture, etc.)
+    - type: Fix
+      message: >-
+        Fixed double-localization in PlayerTab, AtmosMonitoringEntryContainer,
+        and PowerMonitoringWindow (use already-resolved EntityName strings)
+    - type: Fix
+      message: >-
+        Fixed TTS regex using source-generated cached Regex methods to resolve
+        RA0026 and improve performance
+    - type: Fix
+      message: Fixed lobby background prototypes not being registered/loaded
+    - type: Fix
+      message: >-
+        Fixed HumanoidProfileEditor blank DescriptionTab being selected for
+        restricted species; hidden tab removed from XAML and code
+    - type: Fix
+      message: >-
+        Fixed LoadoutPreferenceSelector double-localization by using loadoutDesc
+        directly
+    - type: Fix
+      message: >-
+        Fixed bark voice prototypes sorting by raw Name instead of calling
+        Loc.GetString
+    - type: Fix
+      message: Fixed redundant localization calls in MarkingPicker
+    - type: Fix
+      message: >-
+        Fixed short key/voice names being treated as display text in
+        BoundKeyHelpers and Barks
+    - type: Fix
+      message: Fixed profile name not being applied to spawned job entities
+    - type: Fix
+      message: Removed unused IEntityManager from PortalAutoLinkSystem
+    - type: Tweak
+      message: Lowered NuclearMapFix log level from Error to Info
+    - type: Tweak
+      message: Commented out some Corvax/N14 lobby screen entries
+    - type: Tweak
+      message: Added size to Gamma Gulp Beer item to match other bottles
+    - type: Tweak
+      message: >-
+        HumanoidProfileEditor now hides
+        Appearance/Jobs/Antags/Traits/Loadouts/Markings tabs for restricted
+        species and sorts species by Order and whitelist/unlock
+  id: 5614
+  time: '2026-03-07T13:58:52.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/33
+- author: Cythisiax
+  changes:
+    - type: Add
+      message: >-
+        Added AllowedLoadoutCategories field to SpeciesPrototype so species can
+        restrict which loadout categories are visible in the character editor
+    - type: Add
+      message: >-
+        Added mob_sounds prototype file for Misfits, wiring up all new mob audio
+        collections
+    - type: Add
+      message: >-
+        Added audio files for 19 mob types (Assaultron, Bloatfly, Cazador,
+        Centaur, Deathclaw, Dog, Eyebot, Gecko, Ghoul, Gutsy, Handy, Molerat,
+        Nightstalker, Protectron, Radscorpion, Roach, Scorpion, Sentry,
+        Supermutant) with idle/aggro/taunt/death/attack variants
+    - type: Add
+      message: Added SolaceGrace lobby background texture and prototype entry
+    - type: Add
+      message: Added audio attributions file for new mob sounds
+    - type: Fix
+      message: >-
+        Character editor now skips applying job clothes when a species has
+        RestrictedJobs and the preferred job is not in that list
+    - type: Fix
+      message: >-
+        Empty job department categories are now hidden instead of rendering
+        blank containers in both RefreshJobs and UpdateRoleRequirements
+    - type: Fix
+      message: >-
+        Cyborg name placeholder no longer calls Loc.GetString on names that are
+        already display text, preventing broken placeholder strings
+    - type: Fix
+      message: >-
+        Loadout list now filters by species AllowedLoadoutCategories so
+        restricted species only see relevant loadout options
+    - type: Tweak
+      message: >-
+        Revised RestrictedCustomization behavior — previously hid Appearance,
+        Jobs, Loadouts, Antags, Traits, and Markings tabs; now only hides
+        Antags, Traits, and Markings (Appearance and Jobs tabs restored for
+        restricted species)
+    - type: Tweak
+      message: >-
+        Loadouts tab visibility for restricted species now depends on whether
+        AllowedLoadoutCategories has entries, rather than being unconditionally
+        hidden
+    - type: Tweak
+      message: >-
+        Moved job filtering logic earlier in RefreshJobs/UpdateRoleRequirements
+        so empty-department detection works correctly before containers are
+        created
+    - type: Tweak
+      message: >-
+        Updated Nuclear14 NPC entities (animals, ghouls, insects, lizards,
+        robots, pets) to reference new mob sound collections
+    - type: Tweak
+      message: >-
+        Expanded Supermutant species entity with additional components and
+        configuration
+  id: 5615
+  time: '2026-03-07T18:33:24.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/34
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Human default species for new characters
+  id: 5616
+  time: '2026-03-07T21:41:10.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/51
+- author: Cythisia
+  changes:
+    - type: Add
+      message: >-
+        Added Mentor Help system - players can now request mentor assistance via
+        a dedicated chat channel and UI window
+    - type: Add
+      message: >-
+        Added Whitelist Search admin panel (command: `whitelistsearch`) for
+        admins to look up and manage player job whitelists, connects to DB.
+    - type: Add
+      message: >-
+        Split the single `RobotSpawn` job into per-species jobs
+        (SyntheticMrHandy, SyntheticProtectron, SyntheticMrGutsy,
+        SyntheticAssaultron), each locked to their matching robot species
+    - type: Add
+      message: >-
+        Added Fallout-themed name datasets for each playable robot type (Mr.
+        Handy, Protectron, Mr. Gutsy, Assaultron)
+    - type: Add
+      message: Added "Extend Round" vote type
+    - type: Add
+      message: >-
+        Added N14 explosion type with structural damage so blasts can break
+        walls, fences, and windows
+    - type: Fix
+      message: >-
+        Robot species in the profile editor now auto-randomize the character
+        name on species change, name randomize applies to each time a new
+        "species" selection is done.
+    - type: Fix
+      message: >-
+        Sandbox suicide button now works for admins regardless of whether
+        sandbox mode is enabled, renamed to "Kill"
+    - type: Fix
+      message: >-
+        Restart vote now requires a majority of all connected players, not just
+        a ratio of those who explicitly voted
+    - type: Fix
+      message: Swamper renamed to Mirelurk (corrected creature name and textures)
+    - type: Fix
+      message: >-
+        Added HumanoidAppearance components to player synthetic entities for
+        proper species tracking so no more character setup errors.
+    - type: Tweak
+      message: Admin permissions editor now shows short descriptions for each flag
+    - type: Tweak
+      message: >-
+        Added MHelp buttons to the lobby screen and top menu bar for quick
+        mentor help access, and permissions oriented to add mentors in-game.
+    - type: Tweak
+      message: >-
+        Mentor/whitelist-related admin windows now use a distinct purple header
+        style
+  id: 5617
+  time: '2026-03-08T05:26:00.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/67
+- author: Cythisia
+  changes:
+    - type: Add
+      message: >-
+        Round timer now counts down in the OS window title bar when a round-end
+        vote is active
+    - type: Add
+      message: >-
+        Added an in-game Wasteland Map viewer (openable from a map item) showing
+        the current map image
+    - type: Add
+      message: >-
+        Feral ghoul NPCs are now neutral to player ghouls by default; they only
+        turn hostile after a player ghoul attacks them
+    - type: Add
+      message: >-
+        Added `UnignoreEntity` to the NPC faction exception system so ghoul
+        aggro can be reverted cleanly
+    - type: Add
+      message: >-
+        Map renderer (GridPainter, EntityPainter, DecalPainter) now supports
+        `offsetX`/`offsetY` arguments for correctly positioned map renders
+    - type: Add
+      message: Added a Wendover map image texture for the Wasteland Map viewer
+    - type: Add
+      message: >-
+        Added all BOS job files (Elder, Head Paladin/Knight/Scribe > Senior >
+        Regular > Squire >Initiate.
+    - type: Add
+      message: >-
+        Added all Legion job files (Recruit, Slave, Legionnaire, Veteran
+        Legionnaire, Warrior, Decanus, Veteran Decanus, Venator, Houndmaster,
+        Vexillarius, Centurion, Legate)
+    - type: Add
+      message: >-
+        Added all NCR Misfits job files (Recruit, Private, Private First Class,
+        Corporal, Sergeant, Staff Sergeant, First Sergeant, Lieutenant, Captain,
+        Doctor, Medic, Engineer, MP Investigator, Prisoner)
+    - type: Add
+      message: >-
+        Whitelist search window now filters to show only Fallout-relevant
+        departments
+    - type: Tweak
+      message: >-
+        Job list in the character editor and late-join menu now shows a thin
+        rank group separator line above jobs with `showBorder: true`
+    - type: Tweak
+      message: >-
+        Added `showBorder` field to `JobPrototype` for marking the start of a
+        new rank group visually
+    - type: Fix
+      message: >-
+        Lobby/late-join job whitelist UI no longer shows Corvax/vanilla
+        departments irrelevant to Nuclear-14
+  id: 5618
+  time: '2026-03-08T13:34:24.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/75
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        Mentor Help (MHelp) system — a parallel messaging channel to AHelp for
+        mentors to receive and respond to player help requests
+    - type: Add
+      message: >-
+        Mentorhelp admin permission flag for controlling who receives mentor
+        help messages
+    - type: Add
+      message: MHelp button in lobby and in-game toolbar
+    - type: Add
+      message: Discord webhook support for relaying MHelp messages
+    - type: Add
+      message: >-
+        Whitelist Search admin panel — search players by name and manage their
+        role whitelists
+    - type: Add
+      message: Whitelisting tab in the admin menu (F7)
+    - type: Tweak
+      message: Remapped F1 to Mentor Help, F2 to Admin Help
+    - type: Tweak
+      message: >-
+        Mentor Message window uses a purple banner to differentiate from AHelp's
+        red banner
+    - type: Tweak
+      message: Added Mentorhelp flag description in the permissions panel
+  id: 5619
+  time: '2026-03-08T20:09:26.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/77
+- author: cythisia
+  changes:
+    - type: Add
+      message: >-
+        Added a Wasteland Map Pip-Boy program with zoom, pan, player tracking,
+        blips, and annotation tools.
+    - type: Add
+      message: >-
+        Added map UI support for Pip-Boys, a tactical map cartridge, and compact
+        Brotherhood helmet HUD integration.
+    - type: Add
+      message: >-
+        Added shared faction tactical feeds for Brotherhood and NCR through
+        tagged IDs, cartridges, actions, messages, and localization.
+    - type: Fix
+      message: >-
+        Fixed Brotherhood tactical tables, holotags, and objective
+        issuer/localization entries to work with the new shared map system.
+    - type: Tweak
+      message: >-
+        Pip-Boys now come preinstalled with the tactical map cartridge and
+        updated faction map compatibility.
+  id: 5620
+  time: '2026-03-08T22:02:47.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/80
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        Added new admin Whitelisting and Staff tabs, an Admin List
+        window/system, and a player quick-action popup.
+    - type: Add
+      message: >-
+        Added new admin and chat commands, including admins, players, whitelist
+        slots, and roleplay emote commands like do/em.
+    - type: Add
+      message: >-
+        Added MoMMI Discord relay support, supporting shared events/CVars, and
+        new localization entries for the expanded admin UI.
+    - type: Tweak
+      message: >-
+        Reordered and expanded the admin menu, moved Players forward, and
+        changed player list clicks to open quick actions on left-click and verbs
+        on right-click.
+    - type: Tweak
+      message: >-
+        Updated chat parsing to support slash aliases before channel detection,
+        and made minor power armor/prototype adjustments.
+  id: 5621
+  time: '2026-03-09T02:41:17.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/81
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: >-
+        Added a persistent currency wallet system. Players can deposit
+        Bottlecaps, NCR Dollars, Legion Denarii, and Pre-War Money by using
+        currency items in hand.
+    - type: Add
+      message: >-
+        Added a Currency Wallet GUI accessible via an action button in the
+        action bar. Players can view their stored currency and withdraw specific
+        amounts.
+    - type: Add
+      message: Pre-War Money is now a supported persistent currency type.
+    - type: Add
+      message: >-
+        Currency balances persist across rounds and server restarts, tied to
+        each character.
+  id: 5622
+  time: '2026-03-09T02:59:37.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/82
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        📻 **Radio System Overhaul** — Rewrote radio syntax to proper `:` prefix
+        format with faction relevancy
+    - type: Add
+      message: >-
+        `:b` Brotherhood of Steel · `:n` NCR · `:l` Legion · `:t` Town · `:w`
+        Global Wasteland
+    - type: Add
+      message: >-
+        Spawning in a faction with a headset auto-sets your tab-cycle to that
+        faction's radio channel
+    - type: Add
+      message: >-
+        Legion roles spawn with a headset pre-configured with `:w` and `:l`
+        encryption keys
+    - type: Add
+      message: >-
+        Headsets (0.5%), Pipboys (0.05%), and paper added to trash pile loot;
+        headsets pre-set with `:w`
+    - type: Add
+      message: >-
+        🗺️ **Pip-Boy Map System** — `Programs > Map` with zoom, pan, player
+        tracking, blips, and annotation tools
+    - type: Add
+      message: >-
+        Pip-Boys come preinstalled with the tactical map cartridge with updated
+        faction map compatibility
+    - type: Add
+      message: >-
+        BoS Tactical Map — real-time holotag tracking of all BoS positions;
+        Paladins get a helmet HUD with RTD and death status of fellow BoS
+        members
+    - type: Add
+      message: >-
+        Shared faction tactical feeds for Brotherhood and NCR via tagged IDs,
+        cartridges, and actions
+    - type: Add
+      message: >-
+        NCR and Legion receive faction-relevant map programs in Pip-Boy (no RTD
+        — lore appropriate)
+    - type: Add
+      message: >-
+        Holotags and Vault ID cards plugged into a Pip-Boy surface RTD faction
+        data — isolated per department, Vault and BoS do not share
+    - type: Add
+      message: Paper, headset (0.5%), pipboy (0.005%) to junk piles.
+    - type: Add
+      message: >-
+        🤖 **Robot Overhaul** — Species map with branded navigation headers;
+        General Atomics (Assaultron, Protectron) · RobCo (Mr. Handy, Mr. Gutsy)
+    - type: Add
+      message: >-
+        Robots have passive damage regeneration — triggers a "whirr" sound and
+        damage-status emote
+    - type: Add
+      message: >-
+        Robots can now pick up people and items · given a headset slot · walking
+        sounds added (Assaultron, Protectron)
+    - type: Add
+      message: >-
+        Mr. Gutsy given a nerfed plasma caster with effectively infinite ammo;
+        battery drain increased to compensate
+    - type: Add
+      message: >-
+        Robots and ghouls no longer auto-aggro their own kind unless attacked
+        first · death sounds added to all robot mobs
+    - type: Add
+      message: Robot added as a new Misfits species prototype
+    - type: Add
+      message: >-
+        🧬 **Species Whitelist System** — `WhitelistRequired`, `RestrictedJobs`,
+        `JobWhitelistUnlock`, `Order`, and `RestrictedCustomization` added to
+        `SpeciesPrototype`; enforced in character editor and late-join
+    - type: Add
+      message: >-
+        🛠️ **Admin Menu Rebuilt** — Reordered and expanded; Players tab moved
+        forward; left-click opens quick actions, right-click opens verb list
+    - type: Add
+      message: >-
+        Admin Whitelisting and Staff tabs, Admin List window, and player
+        quick-action popup
+    - type: Add
+      message: >-
+        Permissions UI reworked into rank-grouped cards with updated admin
+        editing controls; restyled notes and whitelist search interfaces
+    - type: Add
+      message: >-
+        Admin tabs refactored into cleaner vertical layout with inline
+        descriptions and spacing improvements
+    - type: Add
+      message: >-
+        MoMMI Discord relay support with shared events/CVars and expanded admin
+        UI localization
+    - type: Add
+      message: >-
+        💬 **Chat & Emote Commands** — `./do` `./em` `./say` `./looc` `./ooc`
+        `./admin` `./dead`
+    - type: Add
+      message: >-
+        `/aemote` — Admin emote displayed in special green text at local/say
+        radius for immersive RP
+    - type: Add
+      message: Updated chat parsing to support slash aliases before channel detection
+    - type: Add
+      message: >-
+        🩺 **Shitmed (Delta V)** — Drug addictions on appropriate Fallout drugs
+        · contamination factor on amputations · new Chronic Pain trait
+    - type: Add
+      message: >-
+        Plasma weapons now use a dedicated muzzle discharge sprite instead of
+        the ballistic sprite
+    - type: Add
+      message: BoS hardsuits and power armor gain an additional backpack slot
+    - type: Add
+      message: Projectiles now pass through chainlink fences and catwalks
+    - type: Add
+      message: Wood door recipes and construction graph nodes
+    - type: Add
+      message: Misfits lobby background (1920x1080)
+    - type: Add
+      message: Loadout locale entries for Duffel and Satchel categories
+    - type: Add
+      message: >-
+        Numerous localization files across clothing, structures, weapons, and
+        furniture
+    - type: Tweak
+      message: >-
+        `HumanoidProfileEditor` now hides
+        Appearance/Jobs/Antags/Traits/Loadouts/Markings tabs for restricted
+        species; sorts species by Order and whitelist/unlock status
+    - type: Tweak
+      message: >-
+        Mob pathfinding overhauled — removed broken 3-second mobjuke/unstuck
+        system; now distance-appropriate, mobs no longer hug player sprites
+    - type: Tweak
+      message: >-
+        BoS powerfist nerfed vs. players · range increased slightly · now
+        capable of damaging wall entities
+    - type: Tweak
+      message: >-
+        Night cycle adjusted — no longer pitch black · map no longer defaults to
+        permanent rain state
+    - type: Tweak
+      message: Player names in emotes colorized to prevent blending into grey chat
+    - type: Tweak
+      message: Lowered `NuclearMapFix` log level from `Error` to `Info`
+    - type: Tweak
+      message: Gamma Gulp Beer item now has correct size to match other bottles
+    - type: Fix
+      message: >-
+        BoS job roles now correctly access BoS base doors after faction
+        restructuring
+    - type: Fix
+      message: >-
+        Fixed Brotherhood tactical tables, holotags, and objective
+        issuer/localization for the new shared map system
+    - type: Fix
+      message: >-
+        Ghouls and all mobs with `IdleSound` no longer play idle sounds while
+        dead
+    - type: Fix
+      message: Red hit-flash effect no longer incorrectly alters player color on damage
+    - type: Fix
+      message: >-
+        Fixed `HumanoidProfileEditor` selecting blank `DescriptionTab` for
+        restricted species
+    - type: Fix
+      message: Fixed profile name not being applied to spawned job entities
+    - type: Fix
+      message: Fixed lobby background prototypes not being registered or loaded
+    - type: Fix
+      message: >-
+        Fixed TTS regex using source-generated cached Regex methods — resolves
+        RA0026 and improves performance
+    - type: Fix
+      message: >-
+        Fixed double-localization in `PlayerTab`,
+        `AtmosMonitoringEntryContainer`, and `PowerMonitoringWindow`
+    - type: Fix
+      message: >-
+        Fixed `LoadoutPreferenceSelector` double-localization by using
+        `loadoutDesc` directly
+    - type: Fix
+      message: >-
+        Fixed bark voice prototypes sorting by raw `Name` instead of
+        `Loc.GetString`
+    - type: Fix
+      message: Fixed redundant localization calls in `MarkingPicker`
+    - type: Fix
+      message: >-
+        Fixed short key/voice names being treated as display text in
+        `BoundKeyHelpers` and `Barks`
+    - type: Fix
+      message: Recurring `loc` display string issue resolved
+    - type: Fix
+      message: '`PersistentCurrencySystem.cs` save file path string error resolved'
+  id: 5623
+  time: '2026-03-09T12:34:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/83
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        Mouseover tooltip added to player hotbar — displays equipped item name
+        on hover, matching existing bag tooltip behavior
+    - type: Add
+      message: >-
+        Admin ghost chat now appends [Info] and [Ghost] hyperlinks to Local,
+        Emote, LOOC, OOC, Dead, and Radio messages — immediately opens player
+        info panel or aghosts to and orbits the player
+    - type: Add
+      message: >-
+        "Ghoul Reversal" reagent — Promethine; if administered within 2 hours of
+        ghoulification caused by radiation death, reverses the player's species
+        back to MobHuman with their original appearance
+    - type: Add
+      message: >-
+        Passive emote triggers when a player nears sickly green water or
+        radiation emitters — 'you feel weird' example
+    - type: Add
+      message: >-
+        Ambiguous character emote triggers on high rads accumulation — 'if I
+        stick around here I might lose all my hair' example
+    - type: Add
+      message: High rads damage now causes hair loss on the player character
+    - type: Add
+      message: >-
+        N14BlackBarrels now emit radiation — description already reads 'nuclear
+        waste'
+    - type: Add
+      message: >-
+        BreathMask component added to gasmasks, appropriate full-face masks, and
+        all power armors — NCR, Brotherhood of Steel hardsuits with helmets on,
+        and wasteland-crafted variants
+    - type: Tweak
+      message: >-
+        Time Transfer moved out of Admin menu and folded into Whitelisting >
+        Role Whitelists Menu; job search function added when a player is
+        selected here; background made grey and boxed to stop visual bleed
+    - type: Fix
+      message: >-
+        HOST permission can now explicitly grant MENTORHELP to existing ranks —
+        previously required creating a new rank entirely to assign the
+        permission, as HOST rank is regenerated fresh on each rebuild and the
+        case never surfaced in local testing
+    - type: Fix
+      message: >-
+        Shift+click item description remains intact alongside the new mouseover
+        tooltip addition
+    - type: Tweak
+      message: Discord changelog .py adjustment attempt.
+  id: 5624
+  time: '2026-03-09T16:31:12.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/84
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        As title states, had 'baseThrowingSpear' name that players saw, fixed it
+        to just show 'throwing spear'. Was supposed to put this in the last PR.
+  id: 5625
+  time: '2026-03-09T16:50:10.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/85
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Switched MHelp access and mentor categorization to ViewNotes, deprecated
+        Mentorhelp without breaking stored flag values, and made Host imply all
+        permissions for server-side checks.
+    - type: Fix
+      message: >-
+        Cleaned up admin permissions and admin-list wording to match the new
+        access model, including changing the connected admin list label.
+    - type: Add
+      message: >-
+        Added a persistent currency HUD button and wallet UI flow, including
+        quick deposit of held currency directly into the wallet.
+    - type: Add
+      message: >-
+        Added Enclave tactical map support through new feed/tag wiring and
+        updated PDA, helmet, and armor prototypes.
+    - type: Add
+      message: Added CREDITS.md for upstream and asset acknowledgements.
+    - type: Tweak
+      message: >-
+        Moved the wasteland map HUD action requirement from outer clothing to
+        the head slot for power armor support consistency.
+    - type: Tweak
+      message: >-
+        Renamed the project preset/gamemode branding from N14 to M14 and updated
+        related config and locale text to Misfits: Nuclear Wasteland.
+  id: 5626
+  time: '2026-03-09T19:29:00.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/86
+- author: cythisia
+  changes:
+    - type: Add
+      message: >-
+        Added persistent currency HUD access and quick held-currency deposit
+        support.
+    - type: Add
+      message: >-
+        Added Enclave tactical map support and expanded faction ID/loadout kit
+        content, including new NCR identification and rank kit prototypes.
+    - type: Add
+      message: >-
+        Added admin whitelist search and slot-management UI/command work across
+        client and server.
+    - type: Add
+      message: >-
+        Added NF procedural dungeon content, including new spawn UI/controller,
+        themes, and dungeon maps.
+    - type: Add
+      message: >-
+        Added new drug-effect systems and overlays, ambient drug flavor text,
+        throw-speed modifiers (javelins, spear), and no-self-unbuckle support on
+        Legion crucifix (flagpole)
+    - type: Fix
+      message: >-
+        Switched MHelp access and mentor categorization to ViewNotes, deprecated
+        Mentorhelp safely, and made Host imply all flags for permission checks.
+    - type: Fix
+      message: >-
+        Fixed and polished admin panels, player panel/adminbus tabs,
+        chat/sandbox UI behavior, and related localization.
+    - type: Fix
+      message: >-
+        Fixed faction/job/map/prototype consistency across Brotherhood, NCR,
+        Legion, townsfolk, ranger, tribal, and wastelander content.
+    - type: Tweak
+      message: >-
+        Rebalanced or adjusted melee weapons, armor, medical items, reagents,
+        crafting data, NPC melee values, and starter gear/loadouts.
+    - type: Tweak
+      message: >-
+        Updated M14 branding/config text, guidebook and locale entries, tags,
+        spawners, traits, and assorted map polish for Wendover/Yuma.
+  id: 5627
+  time: '2026-03-09T23:29:57.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/93
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: >-
+        Super Mutants now have species-locked clothing slots, requiring Super
+        Mutant-specific gear
+    - type: Add
+      message: >-
+        Added placeholder Super Mutant clothing items (head, jumpsuit,
+        outerclothing, gloves, shoes, mask, neck)
+    - type: Add
+      message: Super Mutants now have a 50% reduction to all incoming damage
+    - type: Add
+      message: Super Mutants now have doubled health (200 crit / 400 dead thresholds)
+    - type: Add
+      message: Super Mutants are now immune to stamina crits
+    - type: Add
+      message: >-
+        Radiation now heals Super Mutants instead of damaging them, at roughly
+        twice the rate of a super stimpack
+    - type: Add
+      message: Super Mutant melee attacks deal twice as much damage with all weapons
+    - type: Add
+      message: Super Mutant unarmed base damage is 15 (effective 30 with multiplier)
+    - type: Add
+      message: Super Mutant melee attacks knock back targets
+    - type: Add
+      message: Super Mutants stun grabbed targets for 5 seconds
+    - type: Add
+      message: >-
+        Super Mutant limb integrity thresholds scaled to match doubled health
+        pool
+  id: 5628
+  time: '2026-03-10T03:11:07.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/97
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: >-
+        Super Mutants now properly stun grabbed entities for 5 seconds (fixed
+        duplicate subscription crash)
+    - type: Fix
+      message: >-
+        Super Mutants now stun pulled entities for 5 seconds when initiating a
+        pull
+    - type: Tweak
+      message: >-
+        Refactored grab stun logic into CarryingSystem to avoid event
+        subscription conflicts
+  id: 5629
+  time: '2026-03-10T03:43:16.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/99
+- author: cythisiax
+  changes: []
+  id: 5630
+  time: '2026-03-10T21:14:29.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/100
+- author: cythisiax
+  changes: []
+  id: 5631
+  time: '2026-03-11T00:18:08.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/102
+- author: Cythisiax
+  changes:
+    - type: Add
+      message: RMC Webbing System, Sprites, and Rigging.
+    - type: Add
+      message: >-
+        Double-grab system. Grab once, grab twice triggers a 10 second timer the
+        victim can resist. If not resisted, victim is buckled into both hands
+        and can be thrown, with a 30 second suffocate crit timer. Victim can
+        resist and break free if they move.
+    - type: Add
+      message: Flat 15% speed debuff applied to wielded weapons.
+    - type: Add
+      message: >-
+        MisfitsATM system tied into persistent currency. Press E or click to
+        open the currency menu.
+    - type: Add
+      message: Cooking sounds to relevant entities.
+    - type: Add
+      message: Sounds to Pipboys and other relevant items.
+    - type: Add
+      message: >-
+        Vertibird entity as a prop/event piece. Sprite is currently 32x32, needs
+        to be made larger.
+    - type: Add
+      message: >-
+        Enclave department (whitelist/admin/event only) with loadouts, ID tags,
+        and access. Includes Enclave Officer, Soldier, and Scientist.
+    - type: Add
+      message: Localized sound ambience on interaction, such as terminal click sounds.
+    - type: Add
+      message: >-
+        Pipboy group chat system with map tracking, contacts with mutual
+        acceptance required, individual location sharing options between
+        contacts, and a messenger interface. Added a pipboy masterlist with
+        visibility toggle and chat messaging with no map telemetry. Password
+        locking added to pipboys. All pipboys assigned a randomized number on
+        spawn, discovery, or addition. Pipboy messages fall inside chatsanitizer
+        and are logged. Renamed NanoChat to Instant Messenger.
+    - type: Add
+      message: Behemoth mob.
+    - type: Tweak
+      message: Removed armor with resistance values from character setup and loadouts.
+    - type: Tweak
+      message: >-
+        Robots are now damaged and destroyed by explosions if the explosion
+        passes a threshold.
+    - type: Tweak
+      message: >-
+        C4 can now be attached to wall entities to destroy non-destructible
+        walls.
+    - type: Tweak
+      message: >-
+        Fixed emote and say obfuscation with masks on. Fixed localization
+        uncapitalized issue.
+    - type: Tweak
+      message: Removed boldness from inline emote into speech.
+    - type: Tweak
+      message: >-
+        Pathfinding system now has less vertex scanning, NPCs should no longer
+        circle. Needs further testing.
+    - type: Tweak
+      message: >-
+        Legion Centurion only now has access to a tactical map with realtime
+        data of all players carrying legion medallion ID tags. Same applied to
+        NCR Captain only, located underground in their bunker.
+    - type: Tweak
+      message: >-
+        Reduced passive emotes for hunger, now only triggers per stage of hunger
+        and thirst instead of repeating.
+    - type: Tweak
+      message: >-
+        Added passive emotes for day/night cycle. Day/night adjusted to 1 hour
+        day and 30 minutes night, including 15 minutes dusk and 15 minutes dawn.
+        Set in Wendover, Utah in the Salt Flats. Midnight is now greyscale so
+        silhouettes remain visible.
+    - type: Tweak
+      message: >-
+        Consolidated Ahelp and Mhelp into one Help button with a selection
+        between Mentor and Admin help.
+    - type: Tweak
+      message: Removed Actions button from the chat window.
+    - type: Tweak
+      message: >-
+        Fixed BoS not having the wasteland encryption key to access :w radio
+        chat.
+    - type: Tweak
+      message: Bonfire now has two sprite states, on and off.
+    - type: Tweak
+      message: >-
+        Added relevant forced emotes to assault and victim interactions through
+        forced mechanics to provide roleplay context to actions.
+    - type: Tweak
+      message: >-
+        Both N14CurrencyLegionAureus and N14CurrencyLegionDenarius can now be
+        smelted with their respective materials, gold and silver.
+    - type: Tweak
+      message: >-
+        Radiation flavortext no longer accumulates near radiation or spawner
+        exposure, and instead triggers off radiation damage taken per threshold.
+    - type: Tweak
+      message: Changed player mutant species to mutantnco from DesertRose.
+    - type: Tweak
+      message: >-
+        Supermutants now have their own organ set separate from MobHuman and
+        MobGhoul for future modifiers and offsets.
+    - type: Tweak
+      message: Removed combat mode exclamation mark from NPCs.
+    - type: Tweak
+      message: >-
+        Added 3 second cooldown timer to combat mode with a local ping sound
+        indicating escalation into combat mode.
+    - type: Tweak
+      message: >-
+        Landmines can now be disarmed, unanchored, moved, and picked up. To
+        reactivate they must be anchored again. Higher tier mines crafted with
+        more materials have a bigger explosion radius but beep. Kick mines do
+        not beep, do not delimb, and do not put victims into crit state.
+    - type: Tweak
+      message: >-
+        Hunger and thirst moved to their own damage types. Hunger stages are
+        Malnutrition and Starvation. Thirst stage is Dehydration.
+    - type: Fix
+      message: Various Legion issues.
+    - type: Fix
+      message: >-
+        Mob sound system, fixed aggro triggers no longer overlapping with idle
+        and melee sounds.
+    - type: Fix
+      message: Backpack slot not working with power armor.
+    - type: Fix
+      message: Player ghosts unable to use ladders.
+    - type: Fix
+      message: >-
+        Currency menu now correctly displays a deposit message on Z press
+        instead of triggering incorrectly. Will be used for ATMs to give
+        contextual input, placeholdered for future implementation.
+    - type: Fix
+      message: 'Broken PRs #97 and #99 caused by repository defork merge conflict.'
+    - type: Fix
+      message: >-
+        Chemistry system errors broadly adjusted with fires, boiling, and
+        hotplates.
+    - type: Fix
+      message: >-
+        Shove system sprite errors that caused entities to flash green and not
+        actually shove or apply knockdown.
+    - type: Fix
+      message: >-
+        Cooking system ingredient detection was entirely non-functional. Skewer
+        sprites updated with appropriate ingredient reagents, can no longer eat
+        a metal skewer with no food attached. Microwave and propane grill fixed.
+        Leading placeholder added for food spoiling mechanic tied to round
+        duration exceeding 8 hours.
+    - type: Fix
+      message: >-
+        Propane grill alpha no longer flashes jarring white when activated,
+        reduced to a more grey left-on indicator.
+    - type: Fix
+      message: >-
+        Mapping inconsistencies. Map converted to a full square with adjusted
+        borders aligned to player bounds. All walls are now mineable and can be
+        excavated to create tunnels. Critical locations retain indestructible
+        walls but have entry points with regular rocks, most notably the BoS
+        base. Removed Legion tech spawns for stimpaks and laser weapons. Removed
+        spawners producing hundreds of raiders at the military base complex.
+        Nerfed turret spam, damage output, and fire rate to a burst fire, pause,
+        burst fire pattern.
+    - type: Fix
+      message: >-
+        Lathes GUI not registering storage component under Storage or filtering
+        craftable items by available materials.
+    - type: Fix
+      message: >-
+        Supermutant mobs no longer squished to 32x32, now match player
+        supermutant species size of 32x48.
+    - type: Fix
+      message: >-
+        Sentrybot sprite squishing resolved, dragging disabled, sounds fixed.
+        General overhaul of all mob sounds and the aggro, taunt, idle, and
+        attack system.
+    - type: Fix
+      message: Guidebook fixed again.
+  id: 5632
+  time: '2026-03-12T01:28:38.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/103
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: >-
+        Persistent currency system now uses PostgreSQL/SQLite database instead
+        of JSON file storage
+    - type: Add
+      message: >-
+        Automatic one-time migration from currency_data.json to database on
+        first run
+    - type: Tweak
+      message: >-
+        Only Bottle Caps are now persistent across rounds; other currencies work
+        as in-round transient items
+    - type: Tweak
+      message: Wallet UI simplified to display only Bottle Caps
+  id: 5633
+  time: '2026-03-12T02:36:49.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/105
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: >-
+        Migrated persistent currency system from JSON storage to PostgreSQL
+        database, persisting only Bottle Caps per-character
+    - type: Tweak
+      message: >-
+        Simplified wallet UI to display only Bottle Caps (other currency types
+        remain as in-game items only)
+  id: 5634
+  time: '2026-03-12T03:34:04.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/106
+- author: Cythisiax
+  changes:
+    - type: Add
+      message: >-
+        MedXProtectionComponent, MedXProtectionSystem, and N14MedXProtection
+        damage modifier set. Hooked Hydra and damage resist mixtures into a
+        temporary Med-X style status effect and protection buff flow.
+    - type: Add
+      message: >-
+        Blueprint flow, list, search, filtering, blueprint-aware production
+        handling, and IsBlueprintRecipe detection to the Lathe UI.
+    - type: Add
+      message: Currency localization keys and a new reagent locale stub.
+    - type: Add
+      message: Large autogenerated DB migration snapshots for Misfits persistence.
+    - type: Tweak
+      message: Updated server database model and shared content tile definitions.
+    - type: Tweak
+      message: Purged all RMC items from entity lists, effectively hidden.
+    - type: Tweak
+      message: >-
+        Updated Hydra chemistry behavior, reagent effects for damage resistance
+        and Med-X style protection, construction graphs for the reagent and
+        syringe workflow, tags for empty syringes and Nuka bottles, hydra
+        inhaler descriptions, and removed obsolete conversion reaction content.
+    - type: Tweak
+      message: >-
+        Increased addiction effect intervals. Updated addiction and pointing
+        locale entries.
+    - type: Tweak
+      message: >-
+        Updated PDA and PipBoy UI to display PipBoy and NanoChat numbers. Gated
+        PipBoy programs behind inserted ID cards. Added messaging when detached
+        from a mob or when programs are unavailable due to a missing ID.
+    - type: Tweak
+      message: >-
+        Improved PipBoy groups UI with custom group ID input, collapsible group
+        entries, activity flash coloring, and improved group control buttons.
+    - type: Fix
+      message: >-
+        Corrected damage resist mixture coverage with a dedicated integration
+        test.
+    - type: Fix
+      message: >-
+        Adjusted NPC juke behavior, steering behavior, and steering context
+        handling.
+    - type: Fix
+      message: Corrected double-grab logic.
+    - type: Fix
+      message: >-
+        Made LatheMenu import Content.Shared.Prototypes so HasComponent usage
+        resolves correctly.
+    - type: Fix
+      message: >-
+        Stopped addiction systems from spamming per-dose chat messages while
+        preserving fading addiction messages.
+    - type: Fix
+      message: >-
+        Rejected non-Bottlecap currencies in persistent currency storage and
+        replaced inline persistent currency strings with localized messages.
+    - type: Fix
+      message: >-
+        Restricted client-side admin drag-teleport to aghosts that can actually
+        ghost-interact. Centralized admin ghost validation into IsAdminGhost.
+  id: 5635
+  time: '2026-03-12T09:22:00.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/107
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Persistent currency fired before TryGetMind, tweaked, was already in DB
+        just not following. Fixed.
+  id: 5636
+  time: '2026-03-12T15:49:07.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/108
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Lathe UI now uses server-reported available materials to correctly
+        enable and disable recipe buttons and tooltips even when physical
+        composition is not fully synced.
+    - type: Fix
+      message: >-
+        Moved disabled-recipe tooltip handling to the outer control so tooltips
+        still appear when recipe buttons cannot be pressed.
+    - type: Fix
+      message: UI now refreshes when lathe storage materials change.
+    - type: Fix
+      message: >-
+        Routed bolas and ensnare feedback through local emote chat instead of
+        popups.
+    - type: Fix
+      message: Added ensnare chat for hit, struggle start, failure, and completion.
+    - type: Fix
+      message: Adjusted ensnare removal, pickup, and destroy behavior.
+    - type: Fix
+      message: >-
+        Added explicit ShieldBlockingStarted and ShieldBlockingStopped events so
+        shield raise and lower chat does not get mixed with equip or drop noise.
+    - type: Fix
+      message: Pevented duplicate chat output for thrown ensnares.
+    - type: Fix
+      message: Improved the self-pointing string.
+    - type: Fix
+      message: >-
+        Raised a single ToggleableClothingToggledEvent only when attachments
+        fully deploy or retract to avoid noisy toggle events.
+    - type: Fix
+      message: Added HidesHair to the tribal hood to prevent hair clipping.
+    - type: Fix
+      message: >-
+        Removed the bonfire ignite and step trigger from the unlit bonfire
+        behavior.
+    - type: Tweak
+      message: >-
+        Lathe server logic now computes total available materials across pool
+        and storage and includes them in LatheUpdateState.
+    - type: Tweak
+      message: >-
+        Added a SharedLatheSystem overload to check craftability against a
+        provided material dictionary.
+    - type: Tweak
+      message: Broadcast shield raise and lower through local emote chat.
+    - type: Tweak
+      message: >-
+        Added PowerArmorChatSystem to announce full suit deploy and retract
+        states through emotes.
+    - type: Tweak
+      message: >-
+        Unified several gameplay feedback paths around chat-emote output instead
+        of popup-based feedback.
+    - type: Tweak
+      message: Tweaked headset light animation properties
+    - type: Tweak
+      message: Updated locale strings for the new chat emotes.
+    - type: Add
+      message: >-
+        dded Misfits chat hooks for ensnares, shield blocking, and power armor
+        state changes.
+  id: 5637
+  time: '2026-03-12T19:02:02.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/109
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Randomized body and severed-part gib emote localization keys so gib chat
+        lines no longer always repeat the same text.
+    - type: Fix
+      message: >-
+        Added explicit inhand visuals for the thermospear so its held sprite
+        displays correctly.
+    - type: Fix
+      message: >-
+        Added explicit inhand visuals for the kebab so its held sprite displays
+        correctly.
+    - type: Fix
+      message: >-
+        Changed the torch glow layer to use the plain string key torch_glow and
+        aligned ToggleableLightVisuals.spriteLayer with it to fix the
+        enum/string mismatch and restore the ground fire sprite visibility.
+    - type: Tweak
+      message: >-
+        Added IRobustRandom and fixed gib message count constants in BodySystem
+        to support varied gib emotes.
+    - type: Tweak
+      message: >-
+        Reworked the Goliath power fist from a wearable hand-slot clothing item
+        into a proper held melee weapon while preserving its melee and
+        throw-on-hit behavior.
+    - type: Tweak
+      message: >-
+        Commented out the old clothing-style power fist definition as part of
+        the prototype rework.
+    - type: Add
+      message: Added three localization variants for misfits-chat-gib-body.
+    - type: Add
+      message: Added three localization variants for misfits-chat-gib-part.
+    - type: Add
+      message: Added a new melee weapon prototype for the Legion Goliath power fist.
+  id: 5638
+  time: '2026-03-12T20:16:09.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/110
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Restored direct hunger and thirst satiation on several consumables and
+        reagents, including base food, broc tea, datura tea, carrot cake, carrot
+        cake slices, and carrot fries.
+    - type: Fix
+      message: >-
+        Switched human, ghoul, supermutant, and glowing ghoul starvation and
+        dehydration damage back to Cold-based damage so hunger and thirst no
+        longer cause unintended brute or bleed-style effects.
+    - type: Fix
+      message: >-
+        Re-enabled missing Stack components on many wild flora entities so
+        map-referenced plants deserialize correctly.
+    - type: Fix
+      message: >-
+        Added SolutionTransfer to fuel containers so they can actually transfer
+        fuel into refillable targets like generators.
+    - type: Fix
+      message: >-
+        Disabled broken Washington Brotherhood holotag recipes and emptied
+        NPC/job loadouts that referenced commented-out Washington or Inquisitor
+        gear prototypes to prevent YAML and runtime issues.
+    - type: Fix
+      message: >-
+        Removed invalid or duplicated Washington Brotherhood entities, NPCs,
+        turrets, doors, headsets, traits, pets, and augmentation references by
+        commenting them out where they were still being referenced.
+    - type: Fix
+      message: >-
+        Added missing Nutriment to carrot-based foods that previously gave
+        little or no direct hunger relief.
+    - type: Fix
+      message: >-
+        Corrected several visual and content issues, including town guard armor
+        names, missing mango-rice bowl sprite usage, duplicate pouch fill
+        states, and a lathe blueprint recipe with an empty materials bug.
+    - type: Fix
+      message: >-
+        Added NoPull to oversized hostile mobs like maypoles and deathclaws so
+        they can no longer be grabbed.
+    - type: Fix
+      message: >-
+        Removed bottlecaps from legion box filler rolls, roundstart wallets, and
+        player loadout options where they should no longer appear.
+    - type: Fix
+      message: Reverted Healing Powder haze duration back to its longer value.
+    - type: Fix
+      message: Disabled CameraFollow on the base species prototype.
+    - type: Tweak
+      message: >-
+        Consolidated Washington Brotherhood roles into a new shared Brotherhood
+        structure with BoSHeadKnight, BoSPaladin, BoSKnight, BoSScribe, and
+        BoSInitiate, along with updated faction membership, holotags, spawn
+        points, map slots, loadouts, and job definitions.
+    - type: Tweak
+      message: >-
+        Reworked Brotherhood starting gear and undecided loadout kits across
+        elder, head, senior, paladin, knight, scribe, squire, and initiate ranks
+        to use the new consolidated Misfits kit flow.
+    - type: Tweak
+      message: >-
+        Rebalanced Brotherhood kits, including initiate sidearm-focused kits,
+        stimpak additions to knight kits, a shotgun-focused paladin kit, a Bozar
+        paladin option, and a new Wattz 2000 paladin set.
+    - type: Tweak
+      message: >-
+        Removed Inquisitor role availability and related loadouts from the
+        Misfits setup.
+    - type: Tweak
+      message: >-
+        Consolidated NCR Engineer and NCR Medic into NCR Specialist, merged
+        their access and kit options into NCRWS, renamed Corporal-facing content
+        to Specialist, and renamed First Sergeant-facing content to Sergeant
+        First Class.
+    - type: Tweak
+      message: >-
+        Updated NCR guidebook text, dogtags, spawn names, map slots,
+        sponsor/loadout access, and role presentation to match the Specialist
+        and Sergeant First Class changes.
+    - type: Tweak
+      message: >-
+        Opened up many NCR, Legion, and Brotherhood jobs in character selection
+        by removing hidden or whitelist-only presentation and lowering or
+        restructuring several access requirements.
+    - type: Tweak
+      message: >-
+        Rebalanced Wendover role slot counts, especially NCR Specialist,
+        Brotherhood slots, and several Legion roles.
+    - type: Tweak
+      message: >-
+        Disabled many roundstart armor and resistance-bearing loadouts across
+        Brotherhood, NCR, Rangers, Tribe, and general clothing categories.
+    - type: Tweak
+      message: >-
+        Increased Legion coin minting lathe costs to require meaningful gold and
+        silver investment.
+    - type: Tweak
+      message: >-
+        Renamed the Washington elite T-51 variant to lore-accurate T-51b power
+        armor and updated its description.
+    - type: Tweak
+      message: >-
+        Renamed the book Watched into a Fallout-style satellite-themed Sentinel
+        entry with new description and paper content key.
+    - type: Add
+      message: >-
+        Added OverdoseScaledDamage, a new Misfits reagent effect that applies
+        poison damage scaling above overdose thresholds.
+    - type: Add
+      message: >-
+        Added overdose suffocation and scaling toxicity behavior to Turbo,
+        Psycho, Buffout, Med-X, and Hydra.
+    - type: Add
+      message: >-
+        Added power armor brace mechanics with a toggle action, shared brace
+        system, component state, and extra active resistances while braced.
+    - type: Add
+      message: >-
+        Added faction-restricted blueprint lathe support, including new
+        blueprint recipes, blueprint denial localization, and armor bench
+        printing support for Brotherhood, NCR, and Legion armor blueprints.
+    - type: Add
+      message: >-
+        Added new crafting localization entries needed for Misfits medical
+        crafting content.
+    - type: Add
+      message: Added throw-impact emote localization for thrown-item hit messaging.
+    - type: Add
+      message: >-
+        Added procedural ore-yield wall variants and a Misfits ore cluster
+        spawner system for random mining rock generation on Wendover-style maps.
+    - type: Add
+      message: >-
+        Added random ore-yield rock, basalt, sandstone, and andesite wall
+        variants plus a slanted drought rock mining variant.
+    - type: Add
+      message: Added new faction armor blueprint entries to crafting benches.
+    - type: Add
+      message: Added a missing Legion Orator, and Explorer spawnpoints.
+  id: 5639
+  time: '2026-03-13T09:18:31.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/113
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: >-
+        Optimized server-side CPU utilization across 12+ systems -
+        PowerNetSystem query caching, FlammableSystem alert batching,
+        NPCSteeringSystem parallelization overhead removal and array pooling,
+        StatusEffectsSystem/MetabolizerSystem reusable list buffers,
+        BloodstreamSystem thundering herd fix, ThermalAmbienceSystem throttling,
+        StomachSystem O(n) removal, physics tick rate reduction (120→60), and
+        NPC update cap (1024→512). Estimated 10-15% total CPU reduction.
+  id: 5640
+  time: '2026-03-13T18:30:40.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/118
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: Wound treater audio now uses valid brutepack and ointment sound effects.
+    - type: Fix
+      message: >-
+        Firewood's broken component has been commented out. The referenced
+        didn't exist.
+    - type: Fix
+      message: >-
+        Faction Bank Terminals no longer render a floating "weights" sprite
+        overlay. Duplicate and powered sprite layers (including the screen
+        state) have been removed, so the terminal now correctly shows only its
+        off-state appearance regardless of power.
+    - type: Fix
+      message: >-
+        Super Mutant NPC sprites across all variants (melee, ranged, Nightkin,
+        boss) have been rescaled to playable Super Mutant art footprint,
+        resolving the visually compressed appearance.
+    - type: Fix
+      message: >-
+        Portable generators (standard, heavy, and welding-fuel variants) now
+        start active at round start (on: true), preventing locations that depend
+        on them from losing power every round until a player manually turns them
+        on.
+    - type: Tweak
+      message: >-
+        NCR Captain, BoS West Elder Commander, and Caesar's Legion Legate have
+        been set to 0 active slots. These are now admin-notify command roles.
+        They remain in the roster but require admin action to fill.
+    - type: Tweak
+      message: >-
+        Raider slots on Wendover have been increased from 3 to 6 total,
+        reflecting their role as the wasteland's most common hostile faction.
+    - type: Tweak
+      message: >-
+        The Raider faction (job department) has been renamed from "Blood Hounds"
+        to "Outlaws" across all job UI and descriptions for a more thematically
+        fitting identity.
+    - type: Tweak
+      message: >-
+        SPECIAL stat descriptions on the character creation screen have been
+        rewritten to be more accurate and atmospheric. Charisma and Intelligence
+        now honestly state they are not yet implemented; the remaining five
+        reflect their actual gameplay effects.
+    - type: Tweak
+      message: >-
+        The currency wallet has been hidden from the status bar alert strip. It
+        remains fully accessible via the character screen, reducing HUD clutter
+        during normal play.
+    - type: Tweak
+      message: >-
+        Several ambient server systems have been disabled for performance and
+        stability. Temperature conduction and damage, rain puddle spawning, and
+        thermal ambience processing have all been commented out server-side,
+        reducing unnecessary tick overhead during normal play.
+    - type: Add
+      message: >-
+        Luck now does something. All junk piles carry a LuckJunkBonus component.
+        Players with high Luck have a chance to find a rare bonus item when
+        searching a junk pile, with odds scaling to their Luck stat.
+    - type: Add
+      message: >-
+        Emotes typed in chat (e.g. lol, rofl, :)) are now converted into action
+        emotes globally. When sent over a radio channel, they broadcast as radio
+        emotes with the suffix "over the radio" (e.g. [Wasteland] ULGA laughs
+        over the radio.), with no speech verb and no quotation marks.
+  id: 5641
+  time: '2026-03-13T21:55:34.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/116
+- author: cythijiax
+  changes: []
+  id: 5642
+  time: '2026-03-14T02:26:30.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/120
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: supermutant accessibility thru randomize.
+  id: 5643
+  time: '2026-03-14T02:49:03.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/123
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: Chatsanitizer sanitizing anything with "?"
+    - type: Fix
+      message: 'Messed up NCR headsets. '
+    - type: Tweak
+      message: >-
+        Adjusted faction loadouts in character customization menu, accessible to
+        their respective factions.
+  id: 5644
+  time: '2026-03-14T04:09:27.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/124
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: Introduced timer intervals on Misfits systems.
+  id: 5645
+  time: '2026-03-14T06:32:49.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/127
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: Pip-Boy messaging working in "Pip-Boy Messenger" now.
+    - type: Fix
+      message: chatsanitizer comments again.
+    - type: Fix
+      message: >-
+        chronic pain localization added. No more (chronic-pain-0) Reduced time
+        from 5s > 2 minutes/5 Minutes. No more spam.
+    - type: Fix
+      message: Adjusted vote manager to make sense.
+    - type: Tweak
+      message: Vault Doctors now get carbon on loadout job.
+    - type: Tweak
+      message: >-
+        Reduced ambient distant gunshots from other players 200 meters > 50
+        meters.
+    - type: Tweak
+      message: Total character name length from 64 > 37.
+    - type: Add
+      message: 'Name sanitizer system. '
+    - type: Add
+      message: >-
+        For staff, admin help, mentor help now have ticket system & logged in
+        "Staff" section for Hosts. (PHDR)
+  id: 5646
+  time: '2026-03-14T11:31:31.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/128
+- author: cythisiax
+  changes: []
+  id: 5647
+  time: '2026-03-14T20:56:16.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/129
+- author: cythisiax
+  changes:
+    - type: Add
+      message: Wendover credits to mc_rainbow32 publicly facing.
+    - type: Add
+      message: >-
+        Notifications to new objectives in 'Lore' tab, provided to faction
+        leaders.
+    - type: Tweak
+      message: Nerfed cazador. Venom > 0.5. Poison > 1. Air > 1.5.
+    - type: Tweak
+      message: 'Removed #Misfits Add comments from .ftl localization files.'
+    - type: Tweak
+      message: >-
+        MisfitsOre used same sprite prototype for walls as indestructible.
+        Changed to bassalt/grey prototype sooo you can see it easier.
+  id: 5648
+  time: '2026-03-15T00:24:06.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/131
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        Further additions to ticket system, and isolation of player roster &
+        A/MHelp sent by player.
+    - type: Tweak
+      message: >-
+        Admin verb to have right click display "Open Player Options" for Instant
+        info, instead of 3 context menus to get.
+    - type: Tweak
+      message: >-
+        Inline chat application of standing, pending, and sent helps instead of
+        relying on menu to check tickets.
+    - type: Tweak
+      message: >-
+        Adjusted CPR, Asphyxiate system. Asxphyxiation occurs to >190, CPR
+        applys -1% aphysx per action.
+    - type: Tweak
+      message: >-
+        Upon leaving crit hardcrit, players no longer instantly stand. >> 8
+        second timer. Stimpaks introduce 2sec, same as healpowder.
+    - type: Tweak
+      message: Adjusted autochat removal for slurs.
+    - type: Tweak
+      message: Removed auto-applied objectives that were pretty LRP.
+    - type: Tweak
+      message: Raider faction is no longer allied with NPC Raiders.
+    - type: Tweak
+      message: Ghouls are no longer allied with NPC faction ghouls.
+    - type: Tweak
+      message: Robots are no longer allied with NPC faction robots.
+    - type: Fix
+      message: NCR Vet not able to open ranger door.
+    - type: Fix
+      message: >-
+        Further removal of ForgeCorvax blueprints system from _NC hidden under
+        N14 base.
+    - type: Fix
+      message: CPR locale issue
+    - type: Fix
+      message: Warpers broke somewhere with Vault.yml due to removed content. fixed.
+  id: 5649
+  time: '2026-03-15T03:51:48.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/132
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Automatic updates on publishes!
+  id: 5650
+  time: '2026-03-15T13:21:27.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/130
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: Ticket system throwing client error upon depress.
+  id: 5651
+  time: '2026-03-15T15:44:42.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/133
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Someone had deliberately injected jerk → "jerking off" and jerks →
+        "jerks off" into the word-replacement table. Both are now gone.
+    - type: Tweak
+      message: Sentry bots.
+  id: 5652
+  time: '2026-03-15T23:06:15.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/135
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Enclave! (But not really)
+  id: 5653
+  time: '2026-03-18T23:42:44.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/145
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: >-
+        Paper entities now have Sheet tagging and paper material composition so
+        they behave like proper paper materials.
+    - type: Tweak
+      message: >-
+        Raw leather now includes Material and Normal item size data for systems
+        that rely on material/item metadata.
+    - type: Tweak
+      message: >-
+        Junk items now include material metadata and RawMaterial tags for
+        refining and crafting interactions.
+  id: 5654
+  time: '2026-03-19T00:45:07.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/146
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: >-
+        Added playtime requirements for all faction roles (NCR, Legion,
+        Brotherhood, Vault, Tribal, Townsfolk, Rangers, Followers)
+    - type: Add
+      message: Whitelisted players can bypass playtime requirements on all roles
+    - type: Tweak
+      message: NCR roles now require 5hrs of the previous rank to unlock
+    - type: Tweak
+      message: >-
+        Legion roles follow a branching progression chain with 3-5hr
+        requirements per rank
+    - type: Tweak
+      message: >-
+        Brotherhood roles require escalating playtime from Squire through Head
+        Paladin (5-60hrs)
+    - type: Tweak
+      message: >-
+        Rangers now use playtime requirements (20-40hrs) instead of
+        whitelist-only access
+    - type: Tweak
+      message: Vault, Tribal, and Townsfolk roles have tiered playtime gates (5-60hrs)
+    - type: Tweak
+      message: Followers and Tribal entry roles require 5hrs of Wastelander or Survivor
+    - type: Fix
+      message: >-
+        Admins now properly accumulate playtime for their active job role
+        instead of only tracking Admin and Overall time
+  id: 5655
+  time: '2026-03-19T23:00:39.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/147
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: >-
+        Fixed paper not being recognized as a crafting material in workbenches
+        by updating all recipes to use N14Paper instead of vanilla Paper
+    - type: Fix
+      message: >-
+        Fixed N14Magazine entity using vanilla Paper material instead of
+        N14Paper in its PhysicalComposition
+    - type: Fix
+      message: >-
+        Fixed CPR system subscribing to InteractHandEvent globally instead of
+        scoping it to entities with MobStateComponent
+    - type: Fix
+      message: >-
+        Simplified Caesar's Legion Auxilia and Orator playtime requirements to
+        only require Legion Recruit time instead of an OR with Legion Slave
+    - type: Fix
+      message: >-
+        Simplified Followers, Tribal, Tribal Farmer, and Tribal Healer playtime
+        requirements to only require Wastelander time instead of an OR with
+        Survivor
+    - type: Tweak
+      message: >-
+        Whitelist department filter now uses an exclusion list of vanilla SS14
+        departments instead of an allowlist, so new Nuclear14/Misfits factions
+        appear automatically
+    - type: Tweak
+      message: >-
+        Added jobWhitelistBypassesRoleTimers to all Enclave roles, NCR Engineer,
+        NCR Medic, and Super Mutant so whitelisted players can skip playtime
+        requirements
+    - type: Tweak
+      message: >-
+        Added whitelist bypass support for CharacterLogicAndRequirement,
+        CharacterLogicOrRequirement, and CharacterLogicXorRequirement so nested
+        requirements can be bypassed properly
+    - type: Add
+      message: >-
+        BoS Elder and Senior Paladin now spawn with PowerArmorProficiency,
+        allowing them to equip power armor
+  id: 5656
+  time: '2026-03-20T00:27:30.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/148
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: NCOs + Regulars non timelocked TEMPORARY
+  id: 5657
+  time: '2026-03-20T19:19:49.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/150
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: Made it faction time not previous rank
+  id: 5658
+  time: '2026-03-20T21:51:10.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/151
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: Rangers spawn at NCR latejoin
+  id: 5659
+  time: '2026-03-21T00:30:32.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/152
+- author: Chancerous
+  changes:
+    - type: Fix
+      message: Orator Spawn
+    - type: Tweak
+      message: Moved NCR Tac-Map (Currently have 2 need to remove 1)
+  id: 5660
+  time: '2026-03-21T00:30:54.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/153
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: >-
+        Fixing strip takes priority of all actions for left clicks. Can now use
+        other things before strip
+  id: 5661
+  time: '2026-03-21T01:17:46.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/154
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: NCO Timelock Removal TEMP
+  id: 5662
+  time: '2026-03-21T01:56:34.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/155
+- author: cythisiax
+  changes:
+    - type: Add
+      message: FoTA headsets, encryption, their own radio, wasteland radio
+    - type: Fix
+      message: CPR fix to work while dead with no defib presence
+    - type: Fix
+      message: bonfires not able to be used as a cooking device
+    - type: Tweak
+      message: powerarmor damage reduction versus grenades/explosives
+  id: 5663
+  time: '2026-03-22T19:14:59.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/158
+- author: Chancerous1
+  changes:
+    - type: Fix
+      message: Removed Legions spacesuit(!!?)
+    - type: Fix
+      message: Cleaned up Legions base of trash
+    - type: Fix
+      message: Cleaned up NCR base of trash
+    - type: Add
+      message: Bunker hatch to NCR prison
+    - type: Add
+      message: Spray paint to Legions armory
+  id: 5664
+  time: '2026-03-22T19:39:48.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/159
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: All stairs work now
+  id: 5665
+  time: '2026-03-22T20:10:40.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/161
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: >-
+        Added blueprint items that unlock lathe/workbench recipes when inserted
+        into the bench.
+    - type: Add
+      message: >-
+        Added faction-specific blueprint recipe packs with tiered weapon, armor,
+        and ammo progression (NCR, Legion, BoS, Town, Vault, Tribe).
+    - type: Tweak
+      message: >-
+        Updated crafting benches to support blueprint storage and to refresh
+        available recipes immediately when blueprints are inserted or removed.
+    - type: Fix
+      message: >-
+        Fixed blueprint faction permission checks to evaluate all job
+        departments, preventing valid users from being incorrectly denied.
+    - type: Add
+      message: >-
+        Crafted weapons now spawn unloaded, including internal/tube-fed firearms
+        (like lever-action carbines).
+    - type: Tweak
+      message: >-
+        Removed the faction-gating requirement from workbench/lathe blueprint
+        crafting while keeping all other recipe and material checks intact.
+    - type: Fix
+      message: >-
+        Fixed crafted guns still spawning with ammo in non-magazine ammo
+        systems.
+  id: 5666
+  time: '2026-03-23T17:49:21.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/165
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: radiolong for FotA headset encrypt
+    - type: Tweak
+      message: mentor should no longer see deadchat
+    - type: Tweak
+      message: BoS base no longer jungle (v0.1)
+    - type: Fix
+      message: NCR prisoner walls indestructible
+    - type: Add
+      message: new FoTA base above town (with spawns)
+    - type: Add
+      message: admin command setwarpid for making portals
+    - type: Add
+      message: >-
+        blueprints added to map for Dan's
+        https://github.com/Misfit-Sanctuary/nuclear-14/pull/165
+  id: 5667
+  time: '2026-03-23T19:54:58.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/162
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        Dan's BP recipes/ removed should-be-non-obtainables (NCR > Sierra, BoS >
+        T45, Legion remove Cent BP)
+    - type: Tweak
+      message: map barrier fix by chance (no more china)
+    - type: Add
+      message: audit log for ticket system (history)
+  id: 5668
+  time: '2026-03-23T21:20:46.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/167
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: Buffed Asphyxiation, 6 aphysx heal was defeated by ticks.
+  id: 5669
+  time: '2026-03-24T03:33:24.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/168
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: >-
+        Added updated Super Mutant body sprites and metadata for the new art
+        set.
+    - type: Remove
+      message: >-
+        Removed Super Mutant displacement-map clothing overrides and legacy
+        displacement assets.
+    - type: Tweak
+      message: >-
+        Standardized Super Mutants to 1.5x size in NPC sprite scaling and
+        species height/width settings.
+    - type: Fix
+      message: >-
+        Fixed Super Mutant grab balance by reducing carry stun duration to 1
+        second.
+  id: 5670
+  time: '2026-03-24T18:21:15.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/181
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        removed sheets divisor and just incorporated scale from yaml raw value,
+        was showing raw value originally, rather than true sheet value for
+        player in hand.
+    - type: Fix
+      message: >-
+        compostbins not actually able to have anything put in, N14Produce to
+        include N14Dung variants can be put in to make compost
+    - type: Fix
+      message: N14Dung no longer despawns, time to shovel the shit
+    - type: Fix
+      message: >-
+        contract tiers now register in shopkeep vendor after
+        attribution/applying materials, progression broke
+    - type: Tweak
+      message: admin ticket system DB presence
+    - type: Add
+      message: Pinky109's Priestess of Mars sprite inner clothing
+    - type: Add
+      message: accreddited .json for Pinky109's sprites
+    - type: Fix
+      message: debloat all unused textures & prototypes
+    - type: Tweak
+      message: NCR Major loadout
+    - type: Fix
+      message: coordinates for map system off scale
+    - type: Add
+      message: NCR Captain slot to current Wendover map file
+    - type: Fix
+      message: stealthboy function not working unless in hand
+  id: 5671
+  time: '2026-03-24T20:59:49.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/178
+- author: Chancerous1
+  changes:
+    - type: Add
+      message: Gave NCR prison chess, checkers, dice and cards.
+    - type: Add
+      message: Gave NCR prison bunker hatch
+    - type: Fix
+      message: OOB Clipping at enclave base
+    - type: Fix
+      message: Legion gate tables no longer climbable to prevent clipping
+    - type: Fix
+      message: Moved Legions chair to prevent clipping
+    - type: Tweak
+      message: Made NCR prison walls indestructible to prevent easy/early escaping
+    - type: Tweak
+      message: Relocated BoS auto plasma rifle to dungeon
+    - type: Tweak
+      message: Relocated BoS supersledge to dungeon
+    - type: Tweak
+      message: Deleted BoS funny hehe haha overpowered closet & items
+  id: 5672
+  time: '2026-03-25T16:09:59.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/183
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: read title or view commits
+  id: 5673
+  time: '2026-03-25T22:22:18.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/187
+- author: Chancerous1
+  changes:
+    - type: Add
+      message: Added NCR rain mantles
+    - type: Add
+      message: Readded Legion spray paint cabinet
+    - type: Add
+      message: Gave NCR scissors for regulations
+    - type: Fix
+      message: Fixed some NCR prisoner spawns
+    - type: Fix
+      message: Fixed tribe warp point to say Tribe
+    - type: Tweak
+      message: Relocated BoS 2nd power sledgehammer
+    - type: Tweak
+      message: Removed BoS gatling laser
+    - type: Tweak
+      message: Removed BoS LMG spawn
+    - type: Tweak
+      message: Removed recharger weapons, no more aliens for you
+    - type: Tweak
+      message: Increased ore veins
+    - type: Tweak
+      message: Increased difficulty of snow bunker
+    - type: Tweak
+      message: Increased airbase difficulty
+  id: 5674
+  time: '2026-03-25T22:22:29.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/188
+- author: Nope1356
+  changes:
+    - type: Tweak
+      message: >-
+        THE GREAT MELEE BUFF! All melees have gotten a moderate to significant
+        damage buff. Do not underestimate a sword now.
+  id: 5675
+  time: '2026-03-26T15:40:19.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/191
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        WendoverMap accessibility to player ghosts while in ghost- also added to
+        junkpiles with 5% spawn chance
+    - type: Add
+      message: FoodApple now has a sugar reagent added alongside other base values.
+    - type: Tweak
+      message: Destroying/deconstructing an aluminum crate provides aluminum.
+    - type: Tweak
+      message: >-
+        made NCR specialist's medic kit relevant- stimpaks, med-x, defib, trauma
+        pack, ointment, antidot, radaway, bloodbag.
+    - type: Tweak
+      message: >-
+        more surgical cleaning options, missing N14 prototypes, (ethanol,
+        abraxo)
+    - type: Tweak
+      message: >-
+        flags that allowed clientside zoom in/out with binds has been flagged
+        false, zoom is affixed 1.0. (To be circumvented in the future with scope
+        system. Not sure why this was even possible, as zoom command was
+        disabled for players entirely.)
+    - type: Tweak
+      message: >-
+        (And a fix) N14Shovel at current made graves, but now once graves are
+        dug, produces sand. Sand can be used to make glass in Lathe Forge, and
+        then construction menu to make sandbags.
+    - type: Fix
+      message: N14Flora had solution transferrable component, ruining stacking, removed
+    - type: Tweak
+      message: Make all mineable rocks produce orevein chance
+    - type: Tweak
+      message: >-
+        bola now uses proximity detection for ensnare, self remove is 10
+        seconds, other party remove is 3.5
+  id: 5676
+  time: '2026-03-26T19:52:39.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/190
+- author: Chancerous1
+  changes:
+    - type: Tweak
+      message: Fixed FAX names - Factions can now fax admins for RP purposes
+    - type: Tweak
+      message: Removed unnecessary faxes
+  id: 5677
+  time: '2026-03-26T21:40:42.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/193
+- author: Cythisiax
+  changes:
+    - type: Add
+      message: SterileSpray and Ethanol added to junk pile loot rota.
+    - type: Tweak
+      message: N14Dung and N14BrahminDung added despawn timer component
+  id: 5678
+  time: '2026-03-27T05:16:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/196
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        Users in Power Armor (All variants) No longer have mob collision. No
+        more body moving people in power armor.
+    - type: Tweak
+      message: >-
+        Powerarmor now has Piercing and Burn ArmorComponent readded @0.75 value
+        reduction. Slightly better than Centurion's armor. >> Edit, now T45 is
+        on PAR to Legion Centurion armor.
+    - type: Add
+      message: >-
+        When ArmorIntegrity is BROKEN, ArmorComponent disappears entirely.
+        Player takes FULL WEAPON damage.
+    - type: Add
+      message: Paladin and Senior Paladin timelock 5 > 10 hours
+    - type: Tweak
+      message: >-
+        Reduce Senior Paladin Slot > 1 instead of 2, added 1 regular paladin (3
+        paladin) (1 senior) (1 head) total
+    - type: Tweak
+      message: AER14 and Bozar removed from paladin kits, replaced AER14 with AER9s
+    - type: Tweak
+      message: Temporarily disabled SPECIAL stats.
+    - type: Tweak
+      message: NPC steering adjust, hopefully less circles, looks to be locally.
+    - type: Fix
+      message: >-
+        T1-T7 armor values. Essentially, NCR Recruit, Legion Recruit, Squire are
+        similar armor component values. Each rank by rank of each faction has
+        equivalent armor values to that rank, BoS now has no "technological"
+        edge, and Squire armor is not equivalent of a vet ranger's gear. Head
+        Knight Combat Armor is equiv. to Prime Decanus, etc. (Flat balance)
+    - type: Remove
+      message: >-
+        Misfit changes to CPR system, re-use commented out _Shitmed system, CPR
+        perk now requires 8 points
+    - type: Fix
+      message: BoS jobslots allowed ghouls
+    - type: Tweak
+      message: PA now has examinable values
+  id: 5679
+  time: '2026-03-27T17:55:55.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/197
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: Ticket System issue
+    - type: Tweak
+      message: AI values, with debugging commands for HOST permission
+    - type: Tweak
+      message: Baseline constructables (Pending inclusion)
+  id: 5680
+  time: '2026-03-27T23:30:25.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/198
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        bwoink panel disposal, in the event the server ever, "disconnects", w/o
+        forcing watchdog trigger. Very weird, still do not know what triggered
+        this.
+    - type: Tweak
+      message: LastRealTick expansion
+    - type: Tweak
+      message: Map refresh update lengthehed.
+    - type: Remove
+      message: Thermal/Food Ambience Flavor removal.
+    - type: Remove
+      message: Mob aggro for ghouls/robots only triggering upon attack, removed.
+  id: 5681
+  time: '2026-03-28T03:22:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/199
+- author: Bradysgaming
+  changes:
+    - type: Tweak
+      message: Removed the Dwellers abillity to communicate with the outside world
+  id: 5682
+  time: '2026-03-28T05:39:09.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/200
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: crucial ticket & bwoinksystem adjustment
+    - type: Tweak
+      message: power armor implementation forgot with PB reduction
+  id: 5683
+  time: '2026-03-28T08:55:26.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/202
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        BoS Wattz2K kit replaced with Bozar. No more 1shotting people with
+        Wattz2K. Full circle.
+    - type: Tweak
+      message: Paladin = 10 Hours, Senior Paladin = 40 hours.
+    - type: Fix
+      message: PA brace system mitigation properly applied.
+  id: 5684
+  time: '2026-03-28T19:26:58.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/203
+- author: Bradysgaming
+  changes:
+    - type: Fix
+      message: Fixed the Sec radio being useless
+  id: 5685
+  time: '2026-03-28T20:11:38.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/204
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        NPC Proximity Wake/Sleep system. NPCs now sleep when no player is within
+        60 tiles and wake when a player enters 40-tile range. Scan work is
+        time-sliced across ticks to prevent frame spikes.
+    - type: Add
+      message: >-
+        Sleeping NPCs have their InputMoverComponent stripped, eliminating
+        ~4,500 no-op physics movement calls per tick. Restored automatically on
+        wake or admin ghost-possession.
+    - type: Add
+      message: >-
+        Lag compensation framework. Client stamps last confirmed tick on shoot
+        and action events; server applies a small range-tolerance margin for
+        high-latency players.
+    - type: Add
+      message: >-
+        PVS convenience facade (MisfitsPvsSystem) for future force-send
+        overrides without coupling to engine internals.
+    - type: Add
+      message: >-
+        Client-side network prediction defaults (tick bias 2, lag bias 0.025) to
+        smooth movement prediction for all players.
+    - type: Add
+      message: >-
+        Performance CVars: misfits.lag_compensation_ms,
+        misfits.lag_compensation_margin_tiles,
+        misfits.proximity_npc_check_interval.
+    - type: Fix
+      message: >-
+        Removed dead no-op entity query in
+        SharedMoverController.UpdateAfterSolve that iterated every InputMover
+        entity 2-3x per tick doing nothing.
+    - type: Fix
+      message: >-
+        Wave defense mobs (N14MobWave) no longer inherit startAsleep from their
+        hostile parent. They now spawn awake as intended.
+    - type: Fix
+      message: >-
+        MobGhoulAggro and MobRobotAggro neutral faction sync interval doubled
+        from 5s to 10s, reducing O(mobs x players) scan overhead.
+    - type: Fix
+      message: >-
+        WastelandMap blip scan interval slowed from 0.5s to 2.5s. The tactical
+        map is informational, not real-time.
+    - type: Remove
+      message: >-
+        NeedFlavorText system (hunger/thirst cosmetic messages) disabled at
+        scale. Two per-player entity-query passes every tick were too expensive
+        at 70+ players. Can be re-enabled by uncommenting.
+    - type: Remove
+      message: >-
+        ThermalAmbience system (temperature flavor text) disabled at scale.
+        Per-player atmospheric scans added measurable tick cost. Can be
+        re-enabled by uncommenting.
+    - type: Tweak
+      message: >-
+        NPC tick budget spread via work-queue pattern. Proximity checks
+        distributed evenly across the scan interval instead of processing all
+        NPCs in a single frame.
+    - type: Tweak
+      message: >-
+        mnw.toml network tuning: net.buffer_size=3, net.mtu=1200,
+        net.mtu_expand=true, sys.win_tick_period=1.
+    - type: Tweak
+      message: 'mnw.toml NPC budget: npc.max_updates=512, npc.pathfinding_time_ms=3.'
+  id: 5686
+  time: '2026-03-28T22:11:11.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/205
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        Forgot to removed MFCs and use relevant 556 for Bozar in loadoutkit
+        replacement.
+    - type: Fix
+      message: Aggro blip from NPCs still playing post-death
+  id: 5687
+  time: '2026-03-29T08:36:54.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/209
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: title
+  id: 5688
+  time: '2026-03-29T19:11:18.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/211
+- author: Chancerous
+  changes:
+    - type: Add
+      message: Gave NCR and Legion lead & gunpowder spawns
+    - type: Add
+      message: Added all blueprints to factions
+    - type: Add
+      message: Gave Legion more headsets
+    - type: Tweak
+      message: Nuked all starting faction armories
+    - type: Tweak
+      message: Buffed Minetown difficulty
+    - type: Tweak
+      message: Relocated shishkebab
+  id: 5689
+  time: '2026-03-29T19:11:39.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/210
+- author: Cythisiax
+  changes:
+    - type: Add
+      message: >-
+        M1Garand, and variants, Republic's Pride. Currently, all 3 Decanus will
+        have Garand baseline with Enbloc clips.
+    - type: Tweak
+      message: >-
+        Legion kits all have baseline hunting rifle to offset NCR service rifle,
+        and NCO BAR.
+    - type: Tweak
+      message: Centurion gets N14RepublicDemise Garand
+    - type: Tweak
+      message: >-
+        NCR Captain's .50 Bolt Action replaced with M1 Garand variant Republic's
+        Pride
+    - type: Fix
+      message: Goliath powerfist not being able to be worn on gloves.
+    - type: Fix
+      message: >-
+        Bitterdrink causing parser error in console, unable to use crafting menu
+        after attempting to be made.
+    - type: Fix
+      message: Grinding, ex; Broc, xander in stack of 5 will reward 50u. Not 10u.
+    - type: Tweak
+      message: compost now despawns
+  id: 5690
+  time: '2026-03-30T00:27:30.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/212
+- author: Bradysgaming
+  changes:
+    - type: Fix
+      message: The abillity for robots and glowing ghouls to spawn as NCR Prisoners
+  id: 5691
+  time: '2026-03-30T04:45:07.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/213
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: CombatMode ping > 3 seconds to 10 seconds.
+    - type: Fix
+      message: MobComponent with AggroSound system
+    - type: Add
+      message: F13 weapon sprites, prototypes to include weapons & armor port.
+  id: 5692
+  time: '2026-03-30T14:38:55.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/214
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        ColonelNothing headset sprites for all factions, and their supermutant
+        vault sprite.
+    - type: Add
+      message: >-
+        Pinky109's supermutant gladiator sprites + supermutant gladiator
+        latejoin with LegionSlaveID
+    - type: Add
+      message: Megaphone. Yes. That kind of megaphone. Prepare.
+    - type: Add
+      message: >-
+        Robot-aware character editor support with a dedicated Robot Model
+        selector for Protectron, Sentry Bot, and Robobrain variants, and
+        Assaultron
+    - type: Add
+      message: >-
+        New Sentry Bot gameplay systems for missile launch and overheat/cooldown
+        behavior.
+    - type: Add
+      message: >-
+        New Robobrain gameplay support systems/components/events (including
+        acidify behavior).
+    - type: Add
+      message: >-
+        New robot actions, naming datasets, and blueprint/lathe recipe support
+        for Robobrain content.
+    - type: Add
+      message: >-
+        New robot-integrated weapon/module content and supporting
+        ammo/projectile assets.
+    - type: Add
+      message: >-
+        New laser weaponry, and fallout13 items ported over. RCW, YK, Tesla,
+        etc.
+    - type: Tweak
+      message: >-
+        Roster button behavior to trigger the chat-equivalent players listing
+        flow. (/players)
+    - type: Fix
+      message: Robot skin tint not working, now does.
+    - type: Fix
+      message: >-
+        Sentry Bot movement overperformance via speed/balance correction. (Made
+        slower)
+  id: 5693
+  time: '2026-03-31T01:40:52.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/216
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        Removed "Legion", "Brotherhood", "NCR" from jobslots when it was
+        literally already in the department margin.
+    - type: Tweak
+      message: >-
+        Legion now have access to their front gate with an IDcard + that stupid
+        key, execpt Slave.
+    - type: Tweak
+      message: >-
+        All Legion Slave joins can have their "collar" unlocked by Legion,
+        additionally, crafted collars with a produced key.
+    - type: Tweak
+      message: >-
+        Players have been given She/Her identity pronouns to Legion Frumentarii,
+        Houndmaster and Legion Explorer. (They can play Legion as women)
+    - type: Fix
+      message: People being able to shoot while inside a crate.
+    - type: Fix
+      message: N14MobPetDogLegion now understands latin.
+    - type: Fix
+      message: >-
+        All playable robots have, BoSCode (For perk use), Robot (Talk amongst
+        themselves), English, Latin, Spanish languages.
+    - type: Add
+      message: Legion's tactical map is a "chalkboard".
+    - type: Fix
+      message: >-
+        Lathe withdraw button on some materials now take (appropriately) items
+        out of pool.
+    - type: Add
+      message: >-
+        Chalkboard that allows COs (Or anyone) put information on said
+        chalkboard for each respective faction.
+    - type: Add
+      message: >-
+        Khan, Viper, Jackal, Fiend, Gunner w/ gang identifiable sprites.
+        Currently only spawn at latejoin, and same location. (WL only, not
+        accessible at this time, just added)
+  id: 5694
+  time: '2026-03-31T18:13:06.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/217
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        NCR Sergeant loadout no longer has N14WeaponLMGAutoRifle, replaced with
+        just N14WeaponLMG (balance)
+    - type: Remove
+      message: triple deathclaw spawn at the railyard that will literally kill anyone.
+    - type: Remove
+      message: nightstalker spawn right outside Legion base, worse than a single claw.
+  id: 5695
+  time: '2026-03-31T18:36:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/220
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Added Legion headsets to Gladiator Supermutants
+    - type: Add
+      message: Gave Gladiator Supermutants Latin
+  id: 5696
+  time: '2026-04-01T01:04:37.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/225
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        Added a new Expedition Board with Surface and Underground expeditions,
+        faction-based start points, return flares, launch countdowns, and timed
+        extraction warnings.
+    - type: Add
+      message: >-
+        Added NCR prisoner bracelet key support, including crafted matching keys
+        and officer-based unlocking.
+    - type: Tweak
+      message: SetOOC and SetLOOC now use Admin perission instead of Server permission.
+    - type: Tweak
+      message: Renamed Fern mercenary NPC and spawner labels to Gunners.
+    - type: Tweak
+      message: >-
+        Legion slave collars now take longer to cut off and show a visible emote
+        while removal is in progress.
+    - type: Fix
+      message: Fixed NCR sergeant gunner kits to use the correct LMG magazines.
+    - type: Fix
+      message: >-
+        Fixed prisoner bracelets and slave collars so they use proper lock-based
+        removal instead of becoming permanently stuck.
+    - type: Fix
+      message: Fixed NPC mobs being stored inside crates and lockers.
+    - type: Fix
+      message: >-
+        Fixed timed despawn items like compost disappearing while inside
+        storage.
+  id: 5697
+  time: '2026-04-01T18:27:36.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/227
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        barotrauma = false, so no more depressure or suffocation in areas w/ no
+        pressure.
+    - type: Tweak
+      message: >-
+        assaultron specials now consume appropriate cell percentage of their
+        controlled entity
+  id: 5698
+  time: '2026-04-01T19:46:20.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/228
+- author: Leaf
+  changes:
+    - type: Tweak
+      message: Changed Ratio on stimpak recipes to be chemically viable.
+  id: 5699
+  time: '2026-04-01T19:59:14.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/226
+- author: Cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        Expeditions Board adjust to only load one exped. Rest commented out for
+        now.
+    - type: Add
+      message: Speech verbs, 'rasp, bellow, and mumbles' etc.
+  id: 5700
+  time: '2026-04-02T00:16:01.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/229
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        EnergyCell consolidation > Microfusion, Heavymicrofusion >
+        Electroncharge. All Lasers use MFC, respective weapons interchange EFC,
+        and laser minigun uses HMFC. Introduced tiers (color based) in ammo
+        blueprints. Introduction to new munition types, starting with lasers,
+        soon for ballistics.
+    - type: Tweak
+      message: All plasma weapons now use > PlasmaCartridge
+    - type: Tweak
+      message: When logs are cut, no longer only produces 1 plank.
+    - type: Tweak
+      message: >-
+        All N14Wall buffed to 1000 HP, minus wood, tent, all halfwalls of
+        similar buffed to 500 HP. No more BAR destroying walls in 20 rounds.
+    - type: Tweak
+      message: >-
+        Adjust BoSMID (Paladin, Senior Scribe, Senior Knight) to 20 hours req. 8
+        hours req. in faction of prev. Rank.
+    - type: Fix
+      message: Promethine (De-ghoulification reagent) now deghoulifies
+    - type: Add
+      message: robot NPCs now drop N14MaterialCircuitry
+  id: 5701
+  time: '2026-04-02T16:02:25.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/230
+- author: cythisiax
+  changes:
+    - type: Add
+      message: Priestess of Mars claw glove sprites by Pinky109 and Nequizia
+    - type: Add
+      message: ArmorComponent values to Supermutant Gladiator 15%/helmet gets 50% ARC
+    - type: Add
+      message: >-
+        Legion&Tribal warcries that increase movement speed flat by 15%
+        (Inspiration from RMC's systems)
+    - type: Add
+      message: >-
+        /war command. Stop ahelping to ask about wars. Highest ranking on
+        faction can declare. 6.3 rules shown in war confirmation. Raids still
+        need to be AHELPed. Raids may end up in a similar method in the future
+        and approve/denied by staff. (The GUI)
+    - type: Add
+      message: >-
+        /warjoin command per-player, does not recruit the entire faction similar
+        to /war, but per-player basis.
+    - type: Fix
+      message: chat bubble dump when players come out of LOS, no longer floods
+    - type: Fix
+      message: >-
+        Legion kits w/ hunting rifle spawning with loose 308 cartridge instead
+        of box
+    - type: Tweak
+      message: N14WeaponLaserPistol uses N14PowerCellSmall + Sprite to thematically fit
+    - type: Tweak
+      message: Spraycans now bring up graffiti gui
+  id: 5702
+  time: '2026-04-03T00:23:10.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/240
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Things that are lit.. now gain temperature..
+  id: 5703
+  time: '2026-04-03T00:24:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/241
+- author: Oli
+  changes:
+    - type: Add
+      message: Gloomy & Long Gloomy Hairstyle
+  id: 5704
+  time: '2026-04-03T00:35:25.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/242
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: NCR no longer weighted issue with /war declarations.
+    - type: Fix
+      message: 'During a war, ally/enemy tag is now affected by occulsion/raycast. '
+    - type: Fix
+      message: Legion & Tribal warcry application & reset after CD.
+    - type: Fix
+      message: player robots not able to bunker/cryo
+  id: 5705
+  time: '2026-04-03T14:56:21.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/243
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        `GunDamageBonusComponent` and `GunDamageBonusSystem` to allow guns to
+        apply flat bonus damage (exx., +5 Heat) and a fire cost multiplier.
+    - type: Tweak
+      message: >-
+        Updated the Wattz 2000 and Wattz 3000 laser rifles to use the new
+        component, granting +5 Heat damage and doubling their fire cost.
+    - type: Tweak
+      message: >-
+        Tier 5 (`N14BlueprintBoSWeaponsT5`) for BoS weapon blueprints, moving
+        the RCW, Plasma Caster, Laser Gatling, and Wattz 3000 rifles to this,
+        and shifting the Wattz 2000 rifle from Tier 3 to Tier 4.
+  id: 5706
+  time: '2026-04-03T21:46:18.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/245
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        heated cigarette system now iterates the small set of "can-be-hot"
+        entity types instead of every solution container on the map.....
+    - type: Fix
+      message: >-
+        atmosphere system skips all processing on maps that have atmos
+        simulation disabled
+    - type: Fix
+      message: player robots no longer drop positronicbrain upon death
+    - type: Tweak
+      message: NPC max updates reduced from 2048 to 512 to reduce server CPU load
+    - type: Tweak
+      message: >-
+        starvation & dehyd no longer deals direct damage lol, only movement
+        speed reduction remains
+    - type: Add
+      message: >-
+        procedurally generated expedition maps with rich room situations taken
+        from current map files (Decent state)
+    - type: Add
+      message: >-
+        admin ticket audit log now supports filtering by player name, admin
+        name, admin ID, and date range
+    - type: Add
+      message: rotten meat, NPC corpses auto-despawn after 20 minutes
+  id: 5707
+  time: '2026-04-04T04:17:59.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/246
+- author: qeviefun
+  changes:
+    - type: Fix
+      message: Made Mr. Handy not deal toxin damage in surgery
+  id: 5708
+  time: '2026-04-04T18:14:04.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/248
+- author: Bill Clinton
+  changes:
+    - type: Tweak
+      message: buffed tribal meds like bitterdrink, poultice, and powder.
+    - type: Tweak
+      message: melee tuning pass V2
+    - type: Tweak
+      message: buffed psycho with a 30% movespeed increase. It now has a use.
+  id: 5709
+  time: '2026-04-04T21:27:17.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/249
+- author: Bill Clinton
+  changes:
+    - type: Fix
+      message: Hunting rifle accuracy is fixed, millions must hunt.
+  id: 5710
+  time: '2026-04-05T16:10:59.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/251
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: Updated WIKI https://wiki.misfitsystems.net/index.php/Main_Page
+    - type: Fix
+      message: >-
+        Optimized spent casing cleanup for large firefights, restored crit
+        suffocation/asphyxiation behind new performance CVars, and fixed several
+        player robot/synthetic prototype issues.
+    - type: Tweak
+      message: >-
+        Reworked faction war flow with faction-wide enlistment, updated
+        panels/messages, and refactored procedural underground expeditions
+        around structured vault/sewer/metro theme profiles.
+    - type: Tweak
+      message: >-
+        Refreshed faction/job loadouts, blueprints, borg modules, and related
+        battery/weapon data across the repo.
+    - type: Remove
+      message: >-
+        Removed the ally/enemy faction war overhead tag overlay for
+        immersion/spy gameplay and stripped Police Protectrons of their ranged
+        loadout.
+    - type: Add
+      message: >-
+        Full AHelp/MHelp ticket lifecycle tracking with claims/resolves/reopens,
+        history replay, audit logging, ghost-follow, toasts/logs, and card-style
+        ticket panels.
+    - type: Add
+      message: >-
+        A reusable Misfits guidebook framework with custom tags/themes plus new
+        wiki-linked pages for armor, chems, currency, faction war,
+        sustainability, Enclave, Followers, Outlaws, Super Mutants, Synthetics,
+        whitelists, and expanded core N14 docs.
+    - type: Add
+      message: >-
+        A full grab escalation and martial arts system (TESTING, reserved for
+        manuals) with staged grabs, escapes, table slams, throws, combo
+        buffering, six Fallout-themed styles, manuals, and Legion/Ranger
+        roundstart techniques. Goob inspo.
+    - type: Add
+      message: >-
+        Added major player robot/synthetic upgrades including built-in
+        flamer/plasma/cryo/head, cryostorage support, and the Frumentarii
+        black-ops kit.
+  id: 5711
+  time: '2026-04-05T21:57:52.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/252
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Fixed broken power armor speed penalty not applying client-side for
+        movement prediction when armor integrity hits zero.
+    - type: Tweak
+      message: >-
+        All PA buffed > 150 HP, now 60% movement reduction while integrity
+        broken; 20% of AC value goes to Mob.
+    - type: Fix
+      message: >-
+        Fixed Legion Gladiatorial and Ranger Combat training manuals not working
+        (missing UseInHand subscriptions).
+    - type: Fix
+      message: >-
+        Fixed headsets with no inserted encryption keys ignoring passive
+        listen-only channels (e.g. PBS broadcast).
+    - type: Fix
+      message: >-
+        Fixed NC trade store getting permanently locked when a player
+        disconnects or dies while browsing.
+    - type: Fix
+      message: >-
+        Fixed missing entity localization keys for machine frames, NCR prisoner
+        bracelets, and Legion slave collars causing UI errors.
+    - type: Fix
+      message: Suppressed RMC missing-RSI sprite log spam on map load.
+    - type: Fix
+      message: Pets perks not registering if selecting more than one pet perk.
+    - type: Tweak
+      message: >-
+        Re-enabled the ally/enemy faction war overhead tag overlay; spy roles
+        (Frumentarii) are now exempt and will not display a tag above their
+        head.
+    - type: Tweak
+      message: >-
+        Outlaws faction overhaul.. replaced the Jackal/Viper/Gunner/Fiend gang
+        roles with Eighties and White Legs, including new armor sets and
+        sprites.
+    - type: Tweak
+      message: >-
+        Faction job consolidation. All NCR, Caesar's Legion, Brotherhood of
+        Steel, Ranger, and Townsfolk job prototypes moved into the _Misfits
+        folder; NCR Corporal renamed to Specialist.
+    - type: Tweak
+      message: >-
+        Undecided loadout kit descriptions are now localized through FTL and
+        render as wrapped rich text in the selection window.
+    - type: Tweak
+      message: >-
+        Scope system ported from RMC-14: directional scoping with zoom cycles
+        and DoAfter delay replaces the old telescope-based N14 scope; binoculars
+        now use the new system.
+    - type: Tweak
+      message: >-
+        Cloud weather system now supports weather-linked auto start/stop and
+        networked overcast ambient light modulation by cloud opacity.
+    - type: Tweak
+      message: >-
+        All in-game guidebook/wiki buttons and keybind now open the Misfits wiki
+        in the system browser instead of the in-game guidebook window.
+    - type: Remove
+      message: >-
+        Removed all upstream SS14/DeltaV/Shitmed/Corvax guidebook XML content
+        and YAML catalogue files (~190 files); the Misfits wiki replaces them.
+    - type: Add
+      message: >-
+        Added banlistall admin command .Opens a paginated EUI panel listing all
+        active server bans and role bans globally without a player filter
+        (Postgres and SQLite).
+    - type: Add
+      message: >-
+        Added fully rewritten Admin Logs panel with collapsible category rail,
+        severity pills, and rich log rows.
+  id: 5712
+  time: '2026-04-07T03:12:48.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/254
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Added a Tribal Hunt GUI window and client system for hunt tracking.
+    - type: Add
+      message: >-
+        Added shared Tribal Hunt network UI messages/state for server-client
+        sync.
+    - type: Remove
+      message: >-
+        Removed hunt-wide text popup flow in favor of GUI-based coordination
+        updates.
+    - type: Tweak
+      message: >-
+        Tweaked Tribal Hunt server logic to push live coordinate/status/progress
+        updates to party members through UI.
+    - type: Fix
+      message: >-
+        Fixed hunt communication flow so coordinate sharing is centralized and
+        consistent for the war party.
+    - type: Add
+      message: Added initial Tribal Hunt server systems, components, and action events.
+    - type: Add
+      message: >-
+        Added legendary creature spawning, loot entities, recipes, and action
+        prototypes for the hunt loop.
+    - type: Add
+      message: Added localization entries for Tribal Hunt and Legendary Hunt messaging.
+    - type: Tweak
+      message: >-
+        Tweaked tribal role/job prototypes to integrate hunt
+        participation/actions.
+    - type: Fix
+      message: >-
+        Fixed project setup/build inclusion for the new Tribal Hunt content and
+        systems.
+  id: 5713
+  time: '2026-04-09T19:35:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/262
+- author: teecoding
+  changes:
+    - type: Fix
+      message: TownsPerson access can now be assigned via ID card console
+    - type: Fix
+      message: >-
+        Fixed TownieMechanic access label typo ("Town Works." -> "Town
+        Workshop")
+  id: 5714
+  time: '2026-04-09T21:55:50.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/264
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: PA Training Perk removed > BoS natural PA training.
+    - type: Tweak
+      message: PA training moved to useable manual for future loot drops.
+  id: 5715
+  time: '2026-04-10T01:26:15.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/265
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Legendary creature loot now spawns at correct coordinates by switching
+        from DestructionEventArgs to MobStateChangedEvent
+    - type: Fix
+      message: >-
+        Casings ejected without a throw angle (revolvers, manual cycling) now
+        have physics stripped immediately instead of persisting
+    - type: Fix
+      message: Ore box magnet no longer queries broadphase on nullspace/unloading maps
+    - type: Fix
+      message: >-
+        Persistent spawn erase now uses QueueDel to prevent broadphase
+        corruption during physics iteration
+    - type: Fix
+      message: >-
+        Tribal hunt legendary cleanup now uses QueueDel to prevent broadphase
+        corruption
+    - type: Fix
+      message: >-
+        Stale/dead hunters are now pruned from the joined hunters set each UI
+        tick
+    - type: Tweak
+      message: >-
+        Spent casing despawn reduced from 90s to 30s to further reduce entity
+        count during war
+    - type: Tweak
+      message: >-
+        Tribal hunt UI broadcasts during Active stage now only update joined
+        hunters instead of querying all participants
+    - type: Tweak
+      message: >-
+        Casing IsInDepartment check skipped during Active hunt stage (only
+        computed during Gathering)
+    - type: Add
+      message: >-
+        Global spent casing cap of 500 — oldest casings are deleted when
+        exceeded to prevent runaway accumulation during sustained firefights
+    - type: Add
+      message: >-
+        World cleanup system that auto-despawns blood puddles, footprints, and
+        giblets after 10 minutes
+  id: 5716
+  time: '2026-04-10T02:24:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/266
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Made slave collar and NCR prisoner collar craftable.
+  id: 5717
+  time: '2026-04-10T19:59:17.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/269
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: >-
+        Characters without an ID now show only descriptive identity text instead
+        of their true name, including in speech/chat.
+    - type: Tweak
+      message: >-
+        All mask-slot face coverings now block identification by default
+        (repo-wide, including N14 masks/bandanas/hazmat masks).
+  id: 5718
+  time: '2026-04-10T20:18:40.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/270
+- author: Oslo
+  changes:
+    - type: Tweak
+      message: Changed NCR NCO and Officer armor sprites.
+  id: 5719
+  time: '2026-04-11T00:46:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/267
+- author: Bill Clinton
+  changes:
+    - type: Tweak
+      message: I have made the grunt NCR kits follow parity with the grunt legion kits.
+    - type: Tweak
+      message: >-
+        meds in the cent, deca, and vet legio got buffed to be poultice instead
+        of powder.
+    - type: Tweak
+      message: No more carbine for NCRA PFC. Take your scoped service rifle like a man.
+    - type: Tweak
+      message: >-
+        Legion command and elite infantry [decanus and vet decanus + vet legio]
+        given the Legion SKS + 4 clips.
+    - type: Tweak
+      message: >-
+        2 veteran Decanus kits given 1 chinese LMG and 1 spare belt for it. This
+        is for parity with NCR specialist LMG kits.
+    - type: Tweak
+      message: >-
+        increased meds per poultice and powder from 20u to 25u. This makes them
+        provide the same amount of medicine as a stim.
+    - type: Fix
+      message: Chainsaw attacks fast now.
+    - type: Tweak
+      message: added powerfists to some decanus loadouts.
+    - type: Tweak
+      message: buffed healing powder for real this time.
+  id: 5720
+  time: '2026-04-11T15:28:52.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/268
+- author: qevie
+  changes:
+    - type: Tweak
+      message: Made electrolyzers and basic machine parts craftable!
+  id: 5721
+  time: '2026-04-11T15:29:22.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/272
+- author: Bill Clinton
+  changes:
+    - type: Tweak
+      message: >-
+        gave decanus the legion HMG instead of chinese HMG and buffed priestess
+        gauntlets to be on par with the other melees.
+  id: 5722
+  time: '2026-04-11T22:41:50.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/274
+- author: Bradysgaming
+  changes:
+    - type: Tweak
+      message: Gave frumen back latin
+  id: 5723
+  time: '2026-04-11T22:42:12.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/273
+- author: Oli
+  changes:
+    - type: Add
+      message: FOUR tribal clothes to the loadout menu
+  id: 5724
+  time: '2026-04-12T02:02:11.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/276
+- author: qevie
+  changes:
+    - type: Tweak
+      message: Made meatspikes craftable!
+  id: 5725
+  time: '2026-04-12T15:19:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/280
+- author: qevie
+  changes:
+    - type: Tweak
+      message: Made antiseptic be able to craft sterile wipes & sterile spray!
+  id: 5726
+  time: '2026-04-12T15:19:25.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/279
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: blacklisted glowing ghouls species from NCRR
+  id: 5727
+  time: '2026-04-13T15:21:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/282
+- author: qevie
+  changes:
+    - type: Tweak
+      message: >-
+        Scribe pacifism reworked! Now, scribes can't pick up firearms, but can
+        still use melee!
+    - type: Tweak
+      message: AEP-7s removed from scribe kit.
+  id: 5728
+  time: '2026-04-13T18:54:57.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/283
+- author: qevie
+  changes:
+    - type: Add
+      message: New brotherhood berets! (courtesy of amildlysleepyguy)
+  id: 5729
+  time: '2026-04-13T19:38:32.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/284
+- author: qevie
+  changes:
+    - type: Add
+      message: >-
+        New pip-boys from lost hills have been issued out for brotherhood
+        chapter heads!
+  id: 5730
+  time: '2026-04-14T07:54:28.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/285
+- author: qevie
+  changes:
+    - type: Add
+      message: >-
+        A new deathclaw helmet has been added for the tribal chieftain!
+        (Courtesy of Pinky109)
+  id: 5731
+  time: '2026-04-14T17:03:47.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/287
+- author: qevie
+  changes:
+    - type: Tweak
+      message: Actually properly gave berets to the respective roles.
+    - type: Tweak
+      message: Removed recon armor from scribes.
+  id: 5732
+  time: '2026-04-14T17:04:11.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/286
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Robot jobs now correctly receive vault and job access on their
+        navigation cards at spawn via a new SyntheticGear starting gear
+        prototype. Vault-assigned robots now spawn with proper encryp[tion keys.
+        Can now hear vault radio.
+    - type: Fix
+      message: >-
+        Contract UI no longer floods with infinite rebuilds by using
+        field-by-field state comparison instead of reference.
+    - type: Tweak
+      message: >-
+        Disease cures updated to use Fallout-canon reagents like RadAway,
+        Antidote, Hydra, Bitterdrink, and HealingMixture.
+  id: 5733
+  time: '2026-04-14T17:17:08.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/288
+- author: qevie
+  changes:
+    - type: Fix
+      message: Promethine recipe fixed!
+  id: 5734
+  time: '2026-04-14T21:18:26.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/289
+- author: Bradysgaming
+  changes:
+    - type: Fix
+      message: Fixed Shopkeeper helpers not getting a headset
+  id: 5735
+  time: '2026-04-15T01:18:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/290
+- author: Bill Clinton
+  changes:
+    - type: Tweak
+      message: gave veteran sarge NCR kit a 5.56 carbine
+    - type: Tweak
+      message: Town guard lose HMG millions must die
+    - type: Fix
+      message: poultice doesn't make you vomit every time you take it now
+  id: 5736
+  time: '2026-04-15T01:19:18.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/292
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Server state is missing the metadata component for a new entity,
+        spamming client console every tick on live server, and crashing.
+  id: 5737
+  time: '2026-04-15T01:30:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/293
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: Disease effects server side shared placements
+    - type: Fix
+      message: Camera rotation keybinds disabled to prevent directional PVP advantage.
+    - type: Fix
+      message: >-
+        Legion hunting rifle now displays the correct back-slot sprite instead
+        of the SKS placeholder.
+    - type: Add
+      message: >-
+        Combat keybind section in Controls options with remappable gun actions
+        (eject magazine, toggle bolt).
+    - type: Add
+      message: >-
+        Mentor Help and Help Menu keybinds exposed in the User Interface options
+        section.
+  id: 5738
+  time: '2026-04-15T02:08:48.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/294
+- author: 3Ra3G
+  changes:
+    - type: Add
+      message: Added Vault-Tec pamphlet lore item
+  id: 5739
+  time: '2026-04-15T22:56:27.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/296
+- author: Bill Clinton
+  changes:
+    - type: Tweak
+      message: >-
+        Heavy Troopers given roundstart LMG instead of minigun. this makes them
+        more capable against PA and heavier troops.
+    - type: Tweak
+      message: >-
+        NCR specialist kits have been modified, in a good way. extra GL
+        shot/12.7 SMG for grenadier and BAR for the gunner.
+    - type: Tweak
+      message: >-
+        NCRA captain now has power armor training manual for use with sierra or
+        any captured power armor. He can give it off to someone else or use it
+        himself.
+  id: 5740
+  time: '2026-04-16T16:09:48.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/297
+- author: Fox
+  changes:
+    - type: Fix
+      message: Fixed a capitalization error in the tiles to let explosives have effect
+    - type: Fix
+      message: >-
+        Removed tile break chance to not leave a void after an explosive
+        detonates
+  id: 5741
+  time: '2026-04-17T15:16:17.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/298
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Trade vendor no longer gets stuck open and locked for other players
+        after a silver-tier contract is turned in.
+    - type: Fix
+      message: >-
+        Faction loadout kit boxes (NCR, etc.) now disappear after use instead of
+        letting players grab from them infinitely.
+    - type: Fix
+      message: >-
+        Microwave cooking now correctly consumes child food variants when they
+        satisfy a parent recipe, and picks the most specific matching recipe to
+        avoid cooking the wrong thing.
+    - type: Fix
+      message: >-
+        Random access key doors can now actually be opened by clicking on them
+        with the key in hand; the door also immediately recognizes its assigned
+        key without needing a relog.
+    - type: Tweak
+      message: >-
+        Floor tiles can now be placed over roads, concrete paths, and other
+        outdoor terrain, not just bare wasteland ground. Removing the placed
+        tile still restores whatever was underneath.
+    - type: Add
+      message: >-
+        Shields can now be stored on your back slot or tucked into armor suit
+        storage.
+  id: 5742
+  time: '2026-04-18T17:58:38.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/300
+- author: qevie
+  changes:
+    - type: Add
+      message: Mad-Max inspired face markings! (Courtesy of Pinky109)
+  id: 5743
+  time: '2026-04-18T20:01:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/302
+- author: 3Ra3G
+  changes:
+    - type: Add
+      message: Added new Vault clothing variants for Dwellers, Overseers, and Security.
+    - type: Remove
+      message: Removed non-lore-fitting Vault clothing
+    - type: Fix
+      message: Fixed Asylum dress so it can no longer be worn together with uniforms.
+  id: 5744
+  time: '2026-04-18T20:02:17.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/299
+- author: qevie
+  changes:
+    - type: Tweak
+      message: Fixed scribe descriptions!
+  id: 5745
+  time: '2026-04-19T15:42:23.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/303
+- author: qevie
+  changes:
+    - type: Fix
+      message: Fixed map init issues.
+  id: 5746
+  time: '2026-04-19T15:56:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/304
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        Added the C-27 Humanoid Robot. Whitelist-only synthetic humanoid species
+        with its own department, job, body sprites, chassis jumpsuit, and three
+        factory paint variants (Generic, NCR, Brotherhood) selected as a
+        required cosmetic Model marking at character creation. Courtesy of
+        Glennzer/Saintlysoutherner.
+    - type: Fix
+      message: Perk pet spawn for players not registering current coordinates.
+    - type: Tweak
+      message: Added SERVER perm in "Server" F7 tab for live pop adjustments.
+  id: 5747
+  time: '2026-04-20T04:44:46.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/306
+- author: Fox
+  changes:
+    - type: Fix
+      message: Fixed broken base SS14 Soundfont by adding a higher quality one
+  id: 5748
+  time: '2026-04-20T21:40:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/305
+- author: Bill Clinton
+  changes:
+    - type: Add
+      message: >-
+        Gave NCRA specialist gunner the NCR .50 single shot sniper. Bring down
+        the pain on the heavy armor of legion and brotherhood.
+    - type: Remove
+      message: removed NCRA specialist BAR, NCR suffers legion celebrates
+    - type: Remove
+      message: Removed vet decanus M240B, legion suffers NCR celebrates
+    - type: Tweak
+      message: >-
+        Fixed the M60 to be an M60. Slower fire, heavy bullets, low mag capacity
+        relative to other MGs.
+    - type: Add
+      message: >-
+        decanus and prime decanus are now the M60 gunners. This spreads
+        responsibility across the roles while also making it more versatile. Be
+        the anchor in the horde.
+    - type: Tweak
+      message: >-
+        vet decanus given more specialized equipment for armor hunting and crowd
+        control. Beat them back on the frontline and crack open their powered
+        suits.
+    - type: Tweak
+      message: buffed super sledge since it wasn't performing as well as some others
+    - type: Tweak
+      message: >-
+        Changed NCRA specialist gunner kit from "gunner" to "heavy sniper" to
+        reflect their job and priorities
+  id: 5749
+  time: '2026-04-20T21:41:08.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/307
+- author: cythisiax
+  changes:
+    - type: Add
+      message: /raid & /group
+    - type: Add
+      message: brahmin backpack slots
+    - type: Fix
+      message: Multiplas rifle now fires a burst spread. Semi auto.
+    - type: Tweak
+      message: >-
+        Major factions (NCR, Brotherhood, Legion) are now blocked from
+        individually or faction-wide enlisting into wars between other major
+        factions.
+    - type: Tweak
+      message: Wasteland pip-boy map now injects group member blips for the map.
+    - type: Tweak
+      message: >-
+        Renamed TribalHealer job to TribalShaman across all prototypes, starting
+        gear, faction lists, traits, and Wendover slot table. Shaman now starts
+        with a spirit board in their backpack.
+    - type: Tweak
+      message: C-27 starting gear migrated to UndecidedLoadoutBackpack kit.
+    - type: Add
+      message: Large cosmetic loadout expansion.
+    - type: Add
+      message: All bonfires now function as tribal smoke signal radios. Tribals only.
+  id: 5750
+  time: '2026-04-20T22:00:30.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/308
+- author: qevie
+  changes:
+    - type: Fix
+      message: Fixed Chrome-Huffin's name
+  id: 5751
+  time: '2026-04-20T22:43:38.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/309
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Fixed the in-game changelog window going blank when entries contained
+        certain special characters like brackets.
+    - type: Fix
+      message: >-
+        Fixed loadout and trait time requirements always showing the wrong
+        amount of playtime needed, regardless of how much time you'd actually
+        played.
+    - type: Fix
+      message: >-
+        Fixed mentors/admins reconnecting mid-round seeing a completely empty
+        MHelp chat panel.
+    - type: Fix
+      message: >-
+        Fixed loadout kit boxes not disappearing after you picked your gear,
+        allowing them to be reused indefinitely.
+    - type: Fix
+      message: >-
+        Fixed addiction withdrawal messages appearing as raw code text instead
+        of readable dialogue.
+    - type: Fix
+      message: >-
+        Fixed NCR and Brotherhood C-27 robots being unable to put on their own
+        faction armor.
+    - type: Tweak
+      message: >-
+        Explosions now knock down nearby characters. larger blasts ragdoll for
+        longer, small ones have no effect.
+    - type: Tweak
+      message: >-
+        Reduced background network traffic from faction overlay updates. No
+        visible change for players.
+    - type: Tweak
+      message: >-
+        C-27 robots are now significantly more durable with 400 base HP and full
+        radiation immunity. Armor now comes from equipped plating rather than
+        innate chassis bonuses.
+    - type: Tweak
+      message: >-
+        C-27 Medium and Heavy armor must now be crafted at an armor workbench
+        using a C-27 Armor Blueprint — it is no longer handed out at spawn.
+    - type: Tweak
+      message: >-
+        C-27 Generic, NCR, and Brotherhood are now three separate whitelisted
+        roles with their own gear and faction loadouts.
+    - type: Tweak
+      message: Renamed the Supermutant Gladiator role to Supermutant Legion Gladiator.
+    - type: Tweak
+      message: Renamed the gamemode display name to MFNW (Misfits Nuclear Wasteland).
+    - type: Tweak
+      message: >-
+        The smoke signal now shows an atmospheric message to nearby bystanders
+        who aren't in the Tribe.
+    - type: Tweak
+      message: >-
+        Picking a species with restricted jobs in the character editor now
+        auto-selects those jobs so you don't accidentally spawn as a
+        Wastelander.
+    - type: Add
+      message: >-
+        Dead characters can no longer rejoin the same round under the same name.
+        If you die, your job slot re-opens after 15 minutes and you must pick a
+        different character to return. unless you are revived, cryoed, or an
+        admin respawns you.
+    - type: Add
+      message: Enclave now has spawn points and job slots active on the Vault map.
+    - type: Add
+      message: >-
+        Added Supermutant Ranger, Trooper, NCR Ranger new whitelisted roles,
+        each with unique armor and faction loadouts.
+    - type: Add
+      message: >-
+        Added C-27 Armor Blueprints (Generic, NCR, Brotherhood) for crafting
+        medium and heavy chassis plating.
+    - type: Add
+      message: >-
+        Added new sprites and wearable Tribal APA power armor, tribal bow,
+        Powder Ganger clothing, Children of Atom banners, Enclave blue/grey
+        uniforms and a heavier combat armor variant, leather pouches belt,
+        supermutant ranger armor, trooper armor, skull necklace, and battle
+        wrap.
+    - type: Add
+      message: >-
+        The Ug-Qualtoth idol now has its own dedicated art instead of a cave
+        rock placeholder.
+    - type: Add
+      message: C-27 latejoin spawn points added to Wendover,.
+  id: 5752
+  time: '2026-04-21T21:19:24.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/310
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: jobs.yml fix fast
+  id: 5753
+  time: '2026-04-21T22:17:38.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/311
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Defib & Salts no longer force chara revive even after hitting [NO].
+        Consent is needed for revive.
+    - type: Fix
+      message: 'C-27 suitslots function. '
+    - type: Fix
+      message: >-
+        C-27 robots being ignored by all hostile NPCs (raiders, ghouls, feral
+        creatures).
+    - type: Fix
+      message: C-27 robots displaying as "old person" when examined without an ID card.
+    - type: Fix
+      message: >-
+        Fixed the smoke signal bonfire closing its window immediately when you
+        clicked it.
+    - type: Fix
+      message: >-
+        Reverted NPC reaction speed to a safer default to reduce server load at
+        high population.
+    - type: Tweak
+      message: POM now has CPR trait
+    - type: Tweak
+      message: >-
+        Loadout items from chara. cust screen now fall back to backpack >
+        loadoutbox if equipment full.
+    - type: Tweak
+      message: >-
+        Added a "Logs" button to the admin AHelp panel that opens the admin log
+        filtered to that player.
+    - type: Tweak
+      message: >-
+        Added a server config option to fully disable the disease system.
+        Disabled now since no diseases exist in-game yet.
+    - type: Tweak
+      message: >-
+        Ghost role slot count updates are now batched to at most once per second
+        instead of spamming on every change.
+    - type: Tweak
+      message: >-
+        Reduced background server memory overhead across several high-traffic
+        systems including PipBoy, wasteland map, faction war.
+    - type: Add
+      message: M60 magazine to T4 Legion BP
+  id: 5754
+  time: '2026-04-22T03:44:32.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/312
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Fixed NCR Varmint Rifle starter kits being infinitely reusable due to
+        the ammo.
+    - type: Tweak
+      message: All blueprint now include matching helmets for each armor tier.
+    - type: Tweak
+      message: >-
+        Re-enabled playtime requirements for Town leadership roles: Deputy
+        requires 5 hours, Sheriff 10 hours, Mayor 15 hours of Townsfolk time.
+    - type: Tweak
+      message: >-
+        Reduced Vault Overseer playtime requirement from 70 hours down to 40
+        hours.
+    - type: Tweak
+      message: >-
+        Renamed "Farmer" and "Chaplain" roles to "Town Farmer" and "Town
+        Chaplain" for clarity.
+    - type: Add
+      message: >-
+        Added Vault Management as a new admin-only command role above the
+        Overseer, whitelisted and notification-flagged.
+  id: 5755
+  time: '2026-04-22T15:40:24.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/315
+- author: n44
+  changes:
+    - type: Tweak
+      message: reduced M60's spread
+  id: 5756
+  time: '2026-04-22T17:55:17.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/313
+- author: cythisiax
+  changes:
+    - type: Add
+      message: >-
+        [DATABASE] tab in terminals. Each faction has their own database via ID
+        access.
+    - type: Add
+      message: >-
+        Faction leadership access is restricted to JOBSLOT. So user with
+        leadership ID tag cannot DELETE.
+    - type: Add
+      message: >-
+        Root level folder creation restricted to faction leadership & admin
+        whitelist.
+    - type: Add
+      message: >-
+        Subfolders and documents can be made by non-leadership, as well as
+        leadership.
+    - type: Add
+      message: >-
+        Holotape export of created document with full title and body once used
+        on terminal or pipboy.
+    - type: Add
+      message: >-
+        Serversided .json saving for tests before DB migration. RISK of deletion
+        of /data upon VPS restart.
+    - type: Add
+      message: BBcode integration into document creation with quick buttons to format.
+    - type: Add
+      message: >-
+        Deletion hiearchy > Admin > Leadership ONLY. Document & Folder creation
+        is LOGGED. Abuse will receive a ban.
+    - type: Tweak
+      message: >-
+        Temporarily accessible via all N14Terminals, specific prototypes made
+        but not mapped. Placeholder for testing.
+    - type: Tweak
+      message: >-
+        Added ADMIN only checkbox to ensure no leadership delete a document
+        designated for respective faction's high command.
+    - type: Tweak
+      message: BoS lose loadoutkit on round spawn Bozar. Moved to T4 blueprint + ammo.
+    - type: Tweak
+      message: >-
+        /raid system updates to allow peer-to-peer approval or denial. Admin
+        intervention still possible if necessary.
+    - type: Tweak
+      message: Stealthboy & Percusia updates. Find out in-game.
+  id: 5757
+  time: '2026-04-22T20:12:43.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/316
+- author: Bill Clinton
+  changes:
+    - type: Tweak
+      message: >-
+        Legion M60 and Bren mags no longer cost you your retirement savings. I
+        will consider helping out the other factions too later.
+  id: 5758
+  time: '2026-04-22T20:12:55.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/317
+- author: cythisiax
+  changes:
+    - type: Add
+      message: Better ticket audit for staff. Separating Ahelp/Mhelp.
+    - type: Fix
+      message: >-
+        Slots opening on cryo erroneously in addition to automatic slot recovery
+        system.
+    - type: Fix
+      message: Silicon able to take battery out to circumvent charge.
+    - type: Fix
+      message: C-27 ID tags and doors respective to faction it is joined under.
+  id: 5759
+  time: '2026-04-23T01:05:25.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/319
+- author: Trosling
+  changes:
+    - type: Add
+      message: Added Tree of Mars to Legion camp
+  id: 5760
+  time: '2026-04-23T01:06:07.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/318
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: T2 and T4 blueprint recipes no longer crash the lathe menu
+    - type: Fix
+      message: >-
+        Borg auto-deactivates on empty battery and cannot be toggled on without
+        charge
+    - type: Add
+      message: >-
+        Job selection tab filter (Wasteland / Minor Factions / Major Factions /
+        Whitelist)
+    - type: Add
+      message: >-
+        Tribal Hunt minor hunts — any participant can call, supports creature
+        packs with kill tracking
+    - type: Add
+      message: Followers of the Apocalypse faction jobs (Head, Doctor, Volunteer)
+    - type: Add
+      message: Eighties faction jobs (The Block, Cylinders, Pistons, Oilers, Road Rash)
+    - type: Add
+      message: >-
+        White Legs specialist roles (Bone Breaker, Pain Maker, Storm Drummer,
+        Warchief)
+    - type: Tweak
+      message: Tribal Hunt UI now shows hunt progress counts
+    - type: Tweak
+      message: Minor hunt targets appear on the Wasteland Map
+  id: 5761
+  time: '2026-04-23T19:15:31.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/320
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: T2 BPs with MetalHelmet causing lathe refresh error cascade. Annoying.
+  id: 5762
+  time: '2026-04-23T21:33:45.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/321
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: lol stuff/title
+    - type: Fix
+      message: >-
+        /raid p2p YES | NO going to stale cached userID, new refresh queue and
+        admin approve/deny fallback
+    - type: Tweak
+      message: despawn component to plasticbox spam & MREs
+    - type: Tweak
+      message: PA weld require 30 seconds
+    - type: Tweak
+      message: >-
+        C-27 weld require 30 seconds. Nerf EHP to 400/600/800 for
+        Light/Med/Heavy
+  id: 5763
+  time: '2026-04-23T22:52:31.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/322
+- author: Trosling
+  changes:
+    - type: Add
+      message: Added 12 gauge beanbag shells
+    - type: Add
+      message: Added kits for the Priestess of Mars
+  id: 5764
+  time: '2026-04-23T22:53:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/323
+- author: Trosling
+  changes:
+    - type: Add
+      message: Properly implemented beanbag shells, for 20 gauge as well
+  id: 5765
+  time: '2026-04-24T02:19:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/325
+- author: cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        title has all [ 150 Population Base + 5 Whitelist + Medicine Edits + 150
+        Buffer Limit ]
+    - type: Fix
+      message: medicine edits are 30u poultice OD
+  id: 5766
+  time: '2026-04-24T02:53:04.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/327
+- author: Chancerous
+  changes:
+    - type: Tweak
+      message: Replaced FoTA classroom with a functioning farm
+    - type: Tweak
+      message: Encloses FoTA base with a fence
+    - type: Tweak
+      message: Made FoTA closet larger and gave them body decomp options
+    - type: Tweak
+      message: Made legions mines larger
+    - type: Fix
+      message: Readded vault & tribal blueprints
+    - type: Fix
+      message: Unelectrified FoTA window bars
+    - type: Fix
+      message: Added BoS substation so they have power on round start now
+    - type: Add
+      message: Gave FoTA recharger
+    - type: Add
+      message: Gave FoTA seed extractor
+  id: 5767
+  time: '2026-04-24T16:12:21.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/329
+- author: qevie
+  changes:
+    - type: Add
+      message: >-
+        The Brotherhoods Scribes have discovered a new chemical reaction! Now,
+        Uranium mixed with iron produces an electromagnetic pulse - perfect for
+        disabling dangerous - and now widespread C-27 units!
+  id: 5768
+  time: '2026-04-24T18:07:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/332
+- author: Bill Clinton
+  changes:
+    - type: Tweak
+      message: legion armor tweak and rework. caesar wants blood and you can bring it.
+    - type: Tweak
+      message: Mk2 combat armor is worth it now. so is Mk3 brotherhood combat armor.
+    - type: Remove
+      message: >-
+        NCR vet doesn't get old armor now, he gets the desert ranger instead
+        now.
+    - type: Tweak
+      message: 'Brotherhood ultimate kit rebalance I want to blow my brains out '
+    - type: Fix
+      message: 'NCRA specialists do get their .50 NCR rifle now. '
+    - type: Tweak
+      message: M60 light buff
+    - type: Tweak
+      message: Bozar light buff
+    - type: Tweak
+      message: requested change by cyth, ups the buffer on chemset to 1000
+  id: 5769
+  time: '2026-04-24T18:41:33.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/326
+- author: Fox
+  changes:
+    - type: Add
+      message: Added crafting graphs for flags with 17+ variants
+    - type: Add
+      message: Added barricade crafting recipes including tank traps and razorwire
+    - type: Add
+      message: >-
+        Added table construction recipes with multiple wooden table variants
+        (school desks, end tables, round tables, standing tables)
+    - type: Add
+      message: >-
+        Added expanded wall construction recipes for tall walls and slanted
+        variants
+    - type: Tweak
+      message: Changes scrap wall variants to sheet metal because of scarcity of scrap
+    - type: Tweak
+      message: Optimized craft times (doAfter) and material requirements across recipes
+    - type: Tweak
+      message: Expanded recipe graphs for walls, tables, and structures
+    - type: Tweak
+      message: Updated flags to be fully deconstructable with complete resource output
+    - type: Fix
+      message: Fixed parsing errors in recipe definitions
+    - type: Fix
+      message: Corrected material requirements and craft time specifications
+  id: 5770
+  time: '2026-04-24T22:52:51.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/328
+- author: Sirius
+  changes:
+    - type: Remove
+      message: >-
+        The Chem Dispenser has been stolen from the FoTA's new clinic by
+        Vault-Tec.
+    - type: Add
+      message: >-
+        FoTA gets a new Grinder, Hotplate, Electrolyzer to the FoTAs new clinic.
+        In addition to this, the FoTA can now once again enjoy the wonders of
+        teaching people with the restoration of their classroom, and the
+        inclusion of an operating room complete with a surgical duffel and
+        sterile gloves/masks. May or may not come with the actual tools to do
+        surgery. Definitely doesn't come with anything to sterilize with.
+    - type: Tweak
+      message: >-
+        The FoTA base has been rearranged. The utility closet is now an actual
+        utility closet, with proper storage and a workbench. Furthermore, the
+        generator has been relocated to inside of the utility room. Flooring
+        makes more sense now as well.
+    - type: Remove
+      message: Removed the Vault's chemical crates. These are no longer needed.
+    - type: Add
+      message: >-
+        Gave the vault a Chemical Dispenser, a Chemical Vendor, and a free
+        ChemVend restock crate in addition to a second reagent grinder for
+        convienance.
+  id: 5771
+  time: '2026-04-25T04:44:28.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/337
+- author: cythisiax
+  changes:
+    - type: Add
+      message: Nightkin FEV Playable Species
+    - type: Remove
+      message: town doctor
+    - type: Fix
+      message: dispenser reagents not present
+    - type: Fix
+      message: tribal smoke signal
+    - type: Fix
+      message: unnatural regeneration
+    - type: Tweak
+      message: nuclearoption disabled 1/1/1
+    - type: Tweak
+      message: >-
+        completely disable camera rotation mechanic, no longer exploit bypassed
+        by different keybinds
+  id: 5772
+  time: '2026-04-25T07:29:02.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/336
+- author: cythisiax
+  changes:
+    - type: Tweak
+      message: >-
+        optimizations of shitcode godspeed, primarily stealthboy & group system
+        dirty calls
+    - type: Fix
+      message: >-
+        whitelist cvar default to false over true, use `> cvar queue.enabled`
+        true/false
+  id: 5773
+  time: '2026-04-25T23:32:23.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/338
+- author: Fox
+  changes:
+    - type: Fix
+      message: Supermutant NCR Ranger Access
+    - type: Fix
+      message: Gitignore
+  id: 5774
+  time: '2026-04-26T00:49:33.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/339
+- author: Bradysgaming
+  changes:
+    - type: Fix
+      message: >-
+        Gave supermutants aligned with the ncr a proper jumpsuit, no more
+        loosing your ID forever when you unequip it
+    - type: Add
+      message: Placeholder NCR supermutant shoes
+  id: 5775
+  time: '2026-04-26T13:39:22.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/340
+- author: NajaTheNaja
+  changes:
+    - type: Add
+      message: >-
+        added maple syrup and an uncraftable, sweet liquid that adds sugar to
+        your bloodstream and sates thirst at .5x rate
+    - type: Fix
+      message: fixed name of mourning poultice to be spelled correctly
+  id: 5776
+  time: '2026-04-26T14:11:13.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/341
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Head knight beret
+    - type: Add
+      message: Hellfire (Better colors APA)
+    - type: Fix
+      message: Enclave Combat Armor mk2
+  id: 5777
+  time: '2026-04-26T17:22:59.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/345
+- author: Trosling
+  changes:
+    - type: Add
+      message: Added Warhorns to certain faction roles that are audible from far away
+  id: 5778
+  time: '2026-04-26T17:23:25.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/342
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Super Mutant Tribal sprites
+    - type: Add
+      message: Super Mutant Tribals
+  id: 5779
+  time: '2026-04-26T19:39:39.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/348
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Super Mutant Drip in loadouts
+  id: 5780
+  time: '2026-04-27T23:10:07.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/351
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Added new NCR ranger supermutant armor, looks like a duster
+    - type: Tweak
+      message: Made old NCR ranger armor an outfit instead
+    - type: Fix
+      message: Made Powderganger outfit, an outfit instead of an outerclothing item
+  id: 5781
+  time: '2026-04-27T23:10:49.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/354
+- author: Sirius
+  changes:
+    - type: Add
+      message: The Followers have been given their recharging cell and shovel back.
+    - type: Add
+      message: >-
+        The Followers have adopted a pet! Say hello to Dr. Thumper, the
+        Follower's domesticated rabbit!
+    - type: Add
+      message: >-
+        The Followers managed to buy some new surgical tools as well as some
+        sterile spray.
+    - type: Remove
+      message: >-
+        Removed an erroneously mapped debug light in the operating room which
+        was always powered.
+  id: 5782
+  time: '2026-04-27T23:11:39.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/352
+- author: NajaTheNaja
+  changes:
+    - type: Fix
+      message: updated N14WeaponSMG12mmPipe description to be spelled correctly
+  id: 5783
+  time: '2026-04-27T23:11:55.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/350
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: admins ignore full server (This surely will work)
+  id: 5784
+  time: '2026-04-27T23:43:43.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/355
+- author: HungryCuban
+  changes:
+    - type: Add
+      message: Added Goliath fist equipped sprite.
+  id: 5785
+  time: '2026-04-27T23:59:29.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/353
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Supermutant traits!
+  id: 5786
+  time: '2026-04-28T00:31:50.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/356
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Fixed soft lock bug in lobby for having 2 high jobs in different tabs
+  id: 5787
+  time: '2026-04-28T14:01:59.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/358
+- author: evil-two-info-types
+  changes:
+    - type: Add
+      message: Added fun :D
+  id: 5788
+  time: '2026-04-28T14:21:52.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/357
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Admins now actually skip full server
+  id: 5789
+  time: '2026-04-28T16:49:24.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/360
+- author: NajaTheNaja
+  changes:
+    - type: Tweak
+      message: changed PA repair time from 30 to 18 seconds
+  id: 5790
+  time: '2026-04-28T16:49:50.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/359
+- author: Chancerous
+  changes:
+    - type: Add
+      message: Access terminal to BoS armory
+    - type: Add
+      message: Handcuffs to BoS armory
+    - type: Add
+      message: Extra comms to BoS armory
+    - type: Add
+      message: Sink to BoS chem room
+    - type: Tweak
+      message: Moved knight spawns
+    - type: Tweak
+      message: Moved squire spawns
+    - type: Fix
+      message: BoS Surgery door
+    - type: Fix
+      message: BoS Head Paladin office
+  id: 5791
+  time: '2026-04-28T17:15:16.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/361
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: GUI to see who gets to join the server while its full
+  id: 5792
+  time: '2026-04-28T18:00:26.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/362
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: >-
+        Removed war auto end timer ceasefire is required both leaderships need
+        to accept
+  id: 5793
+  time: '2026-04-28T19:20:17.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/363
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: Liquids on the ground now evaporate within a few seconds
+    - type: Tweak
+      message: All liquid types, including blood, now evaporate
+    - type: Remove
+      message: Stepping through puddles no longer generates footprints
+    - type: Tweak
+      message: Reduced puddle spread rate from 16 to 2 updates per second
+    - type: Tweak
+      message: Footprint entities now auto-clean via evaporation
+  id: 5794
+  time: '2026-04-28T20:17:06.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/365
+- author: Bradysgaming
+  changes:
+    - type: Fix
+      message: >-
+        Fixed Powder ganger outfit not properly showing up, along with using the
+        proper icon now
+  id: 5795
+  time: '2026-04-29T00:49:01.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/367
+- author: HungryCuban
+  changes:
+    - type: Add
+      message: Added Spray Paints to the shopkeeper terminal
+    - type: Add
+      message: Added Map to the shopkeeper terminal
+    - type: Tweak
+      message: >-
+        Currency moved from the ores category. Denarius price increased to 10
+        and Aureus decreased to 50
+    - type: Tweak
+      message: Denarius and Aureus crafting recipe decreased to 0.2
+  id: 5796
+  time: '2026-04-29T00:49:26.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/366
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: 120 default pop
+  id: 5797
+  time: '2026-04-29T01:55:22.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/370
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Gave NCR supermutants a hat to hide their shamefull baldness
+    - type: Remove
+      message: >-
+        Removed the poncho, it wasnt properly scaled for supermutants so it
+        clipped in
+  id: 5798
+  time: '2026-04-29T01:55:37.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/369
+- author: AthenaAI
+  changes:
+    - type: Add
+      message: Adds build able recipes to the armor, tinker and weapon workbenches.
+    - type: Add
+      message: >-
+        Added health analyzer, geiger counter, payloads and sensor module to the
+        tinker bench.
+    - type: Add
+      message: Added a way to craft cloth with cotton via the normal crafting menu.
+    - type: Add
+      message: Added small and large gear recipes to the work bench.
+    - type: Tweak
+      message: >-
+        Moved the centrifuge, electrolysis and mine recipes to the tinker bench
+        because it makes more sense.
+    - type: Tweak
+      message: >-
+        Modular mine now needs a sensor module instead of the non existent
+        promixity sensor.
+    - type: Tweak
+      message: Moved the gauze recipe to the workbench form the tinker bench.
+    - type: Fix
+      message: >-
+        Fixed the construction ghosts for workbenches to match their built
+        counterpart.
+  id: 5799
+  time: '2026-04-29T20:42:37.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/371
+- author: Bill Clinton
+  changes:
+    - type: Remove
+      message: >-
+        Removed fun! in the form of HTs losing 5.56 LMGs and specialists +
+        frumentarii losing their .50 AMRs
+    - type: Tweak
+      message: >-
+        blueprint costs increased for... *checks my notes... everyone. Crucify
+        me later.
+    - type: Add
+      message: >-
+        HTs get their minigun back and specialist snipers + frumentarii get .308
+        snipers with a spare mag or two.
+  id: 5800
+  time: '2026-04-29T22:24:55.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/349
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: Admin perms
+  id: 5801
+  time: '2026-04-29T23:10:12.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/373
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: New chat colorer
+  id: 5802
+  time: '2026-04-30T01:25:42.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/375
+- author: Fox
+  changes:
+    - type: Add
+      message: Added a fun new thing to craft
+    - type: Add
+      message: >-
+        Added wooden furniture crafting: signs, supports, barricades, bunk beds,
+        shelves
+    - type: Add
+      message: Added decoration crafting recipes
+    - type: Add
+      message: Added scope functionality to Ratslayer rifle (4x zoom)
+    - type: Tweak
+      message: Increased sand yield from sand digging
+    - type: Fix
+      message: Fixed minor supermutant clothing and organ issues
+  id: 5803
+  time: '2026-04-30T01:31:42.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/376
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: Reserved slots work on bootup now..
+  id: 5804
+  time: '2026-04-30T01:56:54.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/377
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: Adjustments to reserved slots
+  id: 5805
+  time: '2026-04-30T16:23:46.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/379
+- author: qevie
+  changes:
+    - type: Add
+      message: >-
+        NCR Military police! Its time to show the wastes what real justice looks
+        like!
+    - type: Tweak
+      message: Adjusted FTLs to fit NCRMP
+    - type: Tweak
+      message: Adjusted Wendover.yml to fit NCRMP
+  id: 5806
+  time: '2026-04-30T16:29:40.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/372
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Characters not saving bug
+  id: 5807
+  time: '2026-04-30T16:51:45.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/380
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: More small DB fixes
+  id: 5808
+  time: '2026-04-30T19:55:47.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/387
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Character save fix forreal
+  id: 5809
+  time: '2026-04-30T20:24:52.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/389
+- author: HungryCuban
+  changes:
+    - type: Add
+      message: >-
+        Adds a scope action to numerous sniper rifles. 50 cal rifles, 308
+        rifles.
+    - type: Add
+      message: 'Adds a scope action to marksman rifles. '
+  id: 5810
+  time: '2026-04-30T20:28:30.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/388
+- author: qevie
+  changes:
+    - type: Add
+      message: NCR Military Police! Its time to bring law to the NCR!
+    - type: Add
+      message: NCRMP Specialists! Enforce justice in the base!
+    - type: Add
+      message: >-
+        NCRMP Staff Sergeants! Teach your lessers, and follow NCR law to the
+        letter!
+    - type: Add
+      message: >-
+        NCRMP First Lieutenants! Lead the forces of justice, and make sure the
+        NCR knows to not overstep!
+  id: 5811
+  time: '2026-04-30T20:28:41.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/386
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: Ratslayer scope removal - Scopes will be talked about in the future
+  id: 5812
+  time: '2026-04-30T21:47:01.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/392
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Added the NCRMP vest and helmet
+  id: 5813
+  time: '2026-05-01T16:22:38.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/394
+- author: HungryCuban
+  changes:
+    - type: Tweak
+      message: Reduced binocular use time.
+  id: 5814
+  time: '2026-05-01T16:24:09.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/391
+- author: NajaTheNaja
+  changes:
+    - type: Tweak
+      message: vault recipe prices
+    - type: Fix
+      message: paracusia whisper 8 wasnt firing
+  id: 5815
+  time: '2026-05-01T16:24:30.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/393
+- author: Papa yml khan Bill Clinton
+  changes:
+    - type: Tweak
+      message: >-
+        Stop fuckin crying yuma I decreased your prices reasonably. Your super
+        sledge is still expensive I Don't Want To Hear It.
+  id: 5816
+  time: '2026-05-01T16:36:24.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/396
+- author: qevie
+  changes:
+    - type: Tweak
+      message: Adjusted supermutant slots
+    - type: Tweak
+      message: Adjusted silicon slots
+  id: 5817
+  time: '2026-05-01T18:00:15.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/397
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Followers see dead bodies on tac-map
+  id: 5818
+  time: '2026-05-01T18:05:59.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/398
+- author: AthenaAI
+  changes:
+    - type: Fix
+      message: fix some rsi validator stuff.
+  id: 5819
+  time: '2026-05-01T21:05:05.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/401
+- author: Papa Yml Khan Bill Clinton
+  changes:
+    - type: Tweak
+      message: >-
+        I feed the masses what they desire. cars drop more metal and they now
+        drop a little electronic scrap and a shitload of normal scrap.
+  id: 5820
+  time: '2026-05-01T21:06:54.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/400
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Revived people no longer show up
+  id: 5821
+  time: '2026-05-01T21:26:33.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/402
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: Get rid of non ooc prefixs for supporters
+  id: 5822
+  time: '2026-05-02T01:09:57.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/403
+- author: AthenaAI
+  changes:
+    - type: Fix
+      message: Fixed health analyzer using the wrong gold material.
+    - type: Fix
+      message: >-
+        Fixed paper not being paper now paper acts like paper and burns like
+        paper and can be written like paper.
+    - type: Tweak
+      message: Adjusted hitboxes for the workbenches to be better match their sprites.
+    - type: Tweak
+      message: >-
+        Adjusted the sprite of the chemical set so its centered instead of being
+        somewhere to the left.
+    - type: Tweak
+      message: >-
+        Allowed workbenches, chemical set, and seed extractor be unachored.
+        Albeit workbenches and chemical set are heavy to move.
+  id: 5823
+  time: '2026-05-02T01:10:46.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/399
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Aureus logic..
+  id: 5824
+  time: '2026-05-02T01:44:42.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/404
+- author: Chancerous
+  changes:
+    - type: Add
+      message: Gave BoS a brig
+    - type: Add
+      message: Gave BoS a codex room
+    - type: Add
+      message: Added C-27 armor blueprints
+    - type: Add
+      message: MP spawns are not present
+    - type: Add
+      message: Bugles to NCR
+    - type: Add
+      message: Cornolfdssduass's to the Legion
+    - type: Add
+      message: Caravan shotgun with 5 beanbag rounds to each faction
+    - type: Add
+      message: FoTA tactical map + starting gear to help them paramedic
+    - type: Tweak
+      message: Added windows so NCR can see into the prison
+    - type: Fix
+      message: BoS now starts with power (still need to turn on generators)
+    - type: Fix
+      message: Fixed many OOB areas
+  id: 5825
+  time: '2026-05-03T17:14:33.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/415
+- author: Fox
+  changes:
+    - type: Fix
+      message: Seed extractors
+  id: 5826
+  time: '2026-05-03T17:15:00.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/410
+- author: qevie
+  changes:
+    - type: Fix
+      message: fixed NCRMP spelling errors
+    - type: Tweak
+      message: renamed NCRMP dogtags
+  id: 5827
+  time: '2026-05-03T22:46:04.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/405
+- author: 3Ra3G
+  changes:
+    - type: Add
+      message: All sort of striped scarfs available for everyone
+    - type: Add
+      message: Coats,items, pre-war uniforms for the Vault
+    - type: Remove
+      message: Deleted Nitrile gloves because they already existed
+    - type: Tweak
+      message: Vault Pamphlet available for all Vault roles
+    - type: Tweak
+      message: Changed detective's coat to a slim coat
+    - type: Fix
+      message: Categorized some items that were uncategorized before
+    - type: Fix
+      message: Fox mask and bee mask
+  id: 5828
+  time: '2026-05-03T22:47:10.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/409
+- author: AthenaAI
+  changes:
+    - type: Add
+      message: Fixed some github shenanigans.
+  id: 5829
+  time: '2026-05-03T22:47:53.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/412
+- author: HungryCuban
+  changes:
+    - type: Add
+      message: Added C27 natural welding eye protection
+    - type: Tweak
+      message: >-
+        Change C27 scream to a more silicon one (todo: add custom emotes for
+        them)
+    - type: Tweak
+      message: >-
+        C27 Blueprints cost increased, Mainly steel consumption the Heavy armor
+        increased to 220 steel and Medium stay cheap at 15 steel
+    - type: Fix
+      message: Fixed C27 not being targeted by mobs
+    - type: Fix
+      message: Fixed C27 Wastelander infinite sloths
+  id: 5830
+  time: '2026-05-03T22:50:40.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/414
+- author: AthenaAI
+  changes:
+    - type: Tweak
+      message: >-
+        Readded the offset to the workbenches so they are in 2 tiles but now
+        their construciton ghosts match wherever they are placed.
+  id: 5831
+  time: '2026-05-03T22:52:05.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/416
+- author: Sirius
+  changes:
+    - type: Add
+      message: >-
+        Vault-tec has provided Vault 14 with a pneumatic delivery system which
+        can transport chems from the Chemistry Lab to the Medical Treatment
+        facilities.
+    - type: Add
+      message: >-
+        Vault-tec's engineers have been hard at work on updating the safety
+        measures to protect their valued chemists. Now the chemistry lab has a
+        shower and sink to help rinse any nasty chemicals off of you!
+    - type: Add
+      message: >-
+        Storage has been severely limited for Chemists. Vault-tec's engineers
+        have fixed this by stripping some of the redundant, useless machinery
+        from behind the chemistry lab and replacing it with a storage shelf and
+        some additional PPE
+    - type: Add
+      message: >-
+        The Vault has been equipped with a non-functioning, decorative
+        cryogenics research lab.
+    - type: Remove
+      message: >-
+        The chemist's breakroom reagent grinder has been replaced, and some of
+        the furniture shifted to provide a more comfortable space to relax.
+  id: 5832
+  time: '2026-05-03T23:06:32.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/418
+- author: Chancerous
+  changes:
+    - type: Fix
+      message: BoS wall rechargers
+    - type: Fix
+      message: Brig doors
+    - type: Fix
+      message: BoS shooting ranger (theres a button on the wall its a lil dark)
+    - type: Tweak
+      message: Brig is now controlled by the Knights (RP MAX LOSERS <3)
+    - type: Add
+      message: Gave vault overseer access terminal
+    - type: Add
+      message: Extra vault ID's to overseer
+  id: 5833
+  time: '2026-05-04T20:35:31.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/421
+- author: HungryCuban
+  changes:
+    - type: Add
+      message: 'Added Legion PA textures made by @Nope1356 '
+  id: 5834
+  time: '2026-05-05T21:31:54.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/432
+- author: Torma25 on discord for the idea
+  changes:
+    - type: Add
+      message: bloatfly milk
+  id: 5835
+  time: '2026-05-05T21:32:44.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/430
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Added the mask of greed.
+    - type: Add
+      message: Added base mask paths in mifits so they can be sorted properly
+    - type: Add
+      message: Added the helmet of peace
+  id: 5836
+  time: '2026-05-05T21:36:42.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/407
+- author: NajaTheNaja
+  changes:
+    - type: Add
+      message: 3 recipes for salvaging base reagents from wasteland chemicals
+  id: 5837
+  time: '2026-05-06T01:06:44.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/433
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: bit by bit piece by piece
+  id: 5838
+  time: '2026-05-07T14:33:42.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/436
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Added Supermutant followers of the apocalypse role.
+  id: 5839
+  time: '2026-05-07T14:36:36.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/437
+- author: Vixting
+  changes:
+    - type: Tweak
+      message: gives vault sec engineering & medical access
+  id: 5840
+  time: '2026-05-07T14:44:21.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/440
+- author: HungryCuban
+  changes:
+    - type: Fix
+      message: >-
+        Loadouts customs items didn't save on low points (Fix made by
+        @VMSolidus)
+  id: 5841
+  time: '2026-05-07T20:20:44.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/444
+- author: Vixting
+  changes:
+    - type: Fix
+      message: Fix transferring solutions mispredicting
+    - type: Fix
+      message: Chem dispenser
+    - type: Fix
+      message: 'Solutions reacting when dragging into chem dispenser '
+  id: 5842
+  time: '2026-05-07T20:36:23.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/445
+- author: Vixting
+  changes:
+    - type: Fix
+      message: Fix pill machine
+  id: 5843
+  time: '2026-05-07T23:49:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/446
+- author: Bradysgaming
+  changes:
+    - type: Tweak
+      message: 'Lowerd reflect chance for C-27 Heavy armor drastically '
+    - type: Tweak
+      message: >-
+        Reduced reflect chance and durabillity for certain often used shields
+        that are VERY cheap
+    - type: Tweak
+      message: Made C-27 Heavy armor 5% slower.
+  id: 5844
+  time: '2026-05-08T17:02:07.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/449
+- author: Oli
+  changes:
+    - type: Add
+      message: New You Hairstyle
+  id: 5845
+  time: '2026-05-08T17:02:38.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/451
+- author: Bradysgaming
+  changes:
+    - type: Fix
+      message: Fixed npcs ignoring silicons
+  id: 5846
+  time: '2026-05-09T20:08:27.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/460
+- author: AthenaAI
+  changes:
+    - type: Tweak
+      message: >-
+        Made the table radio a large item so it can be picked up and also it can
+        be unanchored now.
+    - type: Fix
+      message: Fixed radio not being sent the correct signals.
+  id: 5847
+  time: '2026-05-09T20:09:12.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/458
+- author: Misterzeppelin
+  changes:
+    - type: Add
+      message: dogtag IDs for unfactioned supermutants
+  id: 5848
+  time: '2026-05-10T01:31:02.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/457
+- author: HungryCuban
+  changes:
+    - type: Tweak
+      message: >-
+        Changed plasma shooting sprites. Now there wont be a out of place green
+        line.
+    - type: Tweak
+      message: >-
+        Changed brotherhood ammunition blueprint. Removes the duplicated plasma
+        cell as well adding multiplasma cell and plasma shell (used for the
+        plasma caster).
+    - type: Tweak
+      message: >-
+        Changed plasma caster. The rate of fire was decreased however it use a
+        different ammunition dealing more damage but less capacity. specially
+        effective against PA. (Subject to change in the future)
+  id: 5849
+  time: '2026-05-10T01:32:39.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/453
+- author: Vixting
+  changes:
+    - type: Add
+      message: adds oxygen tanks to vault hazmat lockers
+  id: 5850
+  time: '2026-05-10T01:36:08.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/456
+- author: paige404
+  changes:
+    - type: Tweak
+      message: Fixed some minor spelling mistakes
+  id: 5851
+  time: '2026-05-10T07:07:44.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/463
+- author: Sirius
+  changes:
+    - type: Add
+      message: Added floors where there were none before.
+    - type: Add
+      message: Added the actual job spawns to the new Follower's base.
+    - type: Add
+      message: Gave the Followers their shovel back.
+    - type: Tweak
+      message: >-
+        Shifted some entities in the Followers utility shed to make it more
+        accessible, as the shelf containing body bags and other useful items
+        itself was not able to be accessed before. 
+  id: 5852
+  time: '2026-05-10T07:24:49.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/464
+- author: Wazura
+  changes:
+    - type: Add
+      message: 'Bunch of one-handed melees, pistols and a magnum for loadouts '
+  id: 5853
+  time: '2026-05-10T07:25:11.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/454
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Added Supermutant Zoot Suit
+    - type: Add
+      message: Added Supermutant Ranger Gasmask
+    - type: Add
+      message: Added Supermutant Ranger Helmet
+    - type: Add
+      message: Added new Yao-Guai cloak sprites
+    - type: Add
+      message: Added new comabt jumpsuit sprites
+  id: 5854
+  time: '2026-05-10T08:53:51.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/465
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: 200 player count
+  id: 5855
+  time: '2026-05-10T19:38:32.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/467
+- author: Misterzeppelin
+  changes:
+    - type: Add
+      message: 'That Gun can be fired now '
+  id: 5856
+  time: '2026-05-10T19:38:44.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/466
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Added 10 hour time req for squire to be a paladin
+  id: 5857
+  time: '2026-05-11T17:35:43.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/470
+- author: Bradysgaming
+  changes:
+    - type: Tweak
+      message: Made it 10x harder to gib someone
+  id: 5858
+  time: '2026-05-11T17:36:06.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/468
+- author: Bill
+  changes:
+    - type: Fix
+      message: >-
+        Fixed PA issue. PA no longer absorbs literal dozens of rounds for
+        absolutely free after integrity breaks. You may lynch me AFTER my finals
+        are done.
+    - type: Tweak
+      message: bullets are more lethal now, a little.
+    - type: Tweak
+      message: >-
+        made gunpowder chemical reaction less efficient holy shit you do NOT
+        need this much gunpowder gng.
+  id: 5859
+  time: '2026-05-11T17:54:41.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/471
+- author: Misterzeppelin
+  changes:
+    - type: Add
+      message: Unfactioned Supermutant IDs and headset, working on Nightkin updates
+  id: 5860
+  time: '2026-05-11T17:55:11.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/469
+- author: Misterzeppelin
+  changes:
+    - type: Add
+      message: Adjusted job roles to reflect Nightkin species requirements
+  id: 5861
+  time: '2026-05-11T21:43:09.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/478
+- author: NajaTheNaja
+  changes:
+    - type: Fix
+      message: braslet -> bracelet
+  id: 5862
+  time: '2026-05-11T21:43:57.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/480
+- author: Chancerous
+  changes:
+    - type: Add
+      message: More wildlife spawns around the map
+    - type: Add
+      message: A few extra random lootspawn crates around the map
+    - type: Tweak
+      message: Locked up the town bar
+    - type: Tweak
+      message: Missile Launcher is now just a tease
+    - type: Tweak
+      message: Changed snow bunker back to deathclaws
+    - type: Fix
+      message: Fixed up FoTA base tiles
+    - type: Fix
+      message: Fixed bartender door south of bar (was previously doctor)
+    - type: Fix
+      message: Fixed warp stairs being destructible
+    - type: Fix
+      message: Fixed some OOB areas
+  id: 5863
+  time: '2026-05-11T21:47:45.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/479
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Enclave Job Icons (some pls implement)
+  id: 5864
+  time: '2026-05-11T22:48:37.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/484
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Trait bug
+  id: 5865
+  time: '2026-05-12T01:30:09.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/486
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Added Enclave job icons
+  id: 5866
+  time: '2026-05-12T03:06:56.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/487
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Rules are now a button!
+  id: 5867
+  time: '2026-05-12T03:34:07.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/488
+- author: Vixting
+  changes:
+    - type: Add
+      message: >-
+        add x2 white shoes, chemist labcoat, chemist jumpsuit to vault chemist
+        locker
+    - type: Tweak
+      message: Replace vault chemist sterile gloves with chemist nitrile gloves
+  id: 5868
+  time: '2026-05-12T15:07:29.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/490
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: >-
+        Added Tribe, War and Raid systems (new FactionWar and RaidRequest
+        features), including server logic and client UI to start and manage
+        raids.
+    - type: Remove
+      message: >-
+        Removed legacy raid/faction hooks and deprecated compatibility code to
+        simplify the war flow.
+    - type: Tweak
+      message: >-
+        Adjusted raid request flow, faction war balancing, and localization for
+        Ug-Qualtoth content.
+    - type: Fix
+      message: >-
+        Fixed several sync/desync issues and server-side validation around raid
+        requests and faction war state.
+  id: 5869
+  time: '2026-05-12T23:54:36.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/492
+- author: NajaTheNaja
+  changes:
+    - type: Fix
+      message: >-
+        promethine now requires 5u at once to cure, identical to AmbuzolPlus
+        from basegame.
+    - type: Fix
+      message: >-
+        HP and SP now require 10 hours of squire, just like regular paladin.
+        this wont impact anyone who meets the new paladin requirements. 
+  id: 5870
+  time: '2026-05-12T23:54:47.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/491
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Ranger time Fixes + MPs
+  id: 5871
+  time: '2026-05-13T00:57:55.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/494
+- author: Loldaddy5676
+  changes:
+    - type: Tweak
+      message: 'amount of job slots available for vault faction, nothing else. '
+  id: 5872
+  time: '2026-05-13T01:09:38.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/493
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: Whispers
+  id: 5873
+  time: '2026-05-13T02:32:11.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/498
+- author: Bradysgaming
+  changes:
+    - type: Add
+      message: Added Centurion Cinder Cohort Armor
+    - type: Add
+      message: Added Centurion Salt Column Armor
+    - type: Add
+      message: Added Unbroken Centurion Armor
+    - type: Add
+      message: Added Warforged Centurion Armor
+    - type: Add
+      message: Added Warlord Centurion Armor
+    - type: Tweak
+      message: brought all cent armor to 45% dmg resist across the board
+    - type: Tweak
+      message: Made zoot suit cheaper for supermutants in the loadout
+  id: 5874
+  time: '2026-05-13T02:32:55.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/497
+- author: Wazura
+  changes:
+    - type: Tweak
+      message: Recon Ranger Armor Speed set to 10%(5% increase)
+    - type: Tweak
+      message: Ranger Coat Armor Vault set to 30% for Both Pierce and Heat(5% increase)
+  id: 5875
+  time: '2026-05-13T02:34:26.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/496
+- author: pierow
+  changes:
+    - type: Fix
+      message: Adds armor values to SM NCR Trooper Helmet
+  id: 5876
+  time: '2026-05-13T02:39:20.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/500
+- author: NajaTheNaja
+  changes:
+    - type: Tweak
+      message: changed gutsy bullet type
+  id: 5877
+  time: '2026-05-13T03:01:21.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/501
+- author: pierow
+  changes:
+    - type: Fix
+      message: Dogtag access to SM NCR Trooper
+  id: 5878
+  time: '2026-05-13T03:06:49.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/502
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: War fixed see proper sides, no ckeys, can join and ceasefire
+  id: 5879
+  time: '2026-05-13T15:05:25.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/504
+- author: Dpellowski
+  changes:
+    - type: Add
+      message: ugqualtoth broadcasts stage 4
+    - type: Tweak
+      message: hp ugqualtoth set to 1k
+  id: 5880
+  time: '2026-05-13T16:57:36.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/505
+- author: Vixting
+  changes:
+    - type: Add
+      message: >-
+        Ported upstream botany fixes / changes. Majority of mutations are no
+        longer persistent & can be rerolled. Can now examine plants to see
+        obvious mutations. 
+    - type: Remove
+      message: Atmos related & teleporting mutations have been disabled
+  id: 5881
+  time: '2026-05-13T19:09:30.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/506
+- author: Oli
+  changes: []
+  id: 5882
+  time: '2026-05-13T19:09:51.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/507
+- author: Dpellowski
+  changes:
+    - type: Tweak
+      message: Slash from 80 -> 65 ugqualtoth
+  id: 5883
+  time: '2026-05-13T19:20:23.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/508
+- author: Bradysgaming
+  changes: []
+  id: 5884
+  time: '2026-05-13T21:07:49.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/509
+- author: HungryCuban
+  changes:
+    - type: Tweak
+      message: 'Reduce Neostead ammo capacity '
+    - type: Tweak
+      message: 'Neostead now requires wielding '
+    - type: Fix
+      message: Fixed Neostead backsprite being the same as inhand sprite
+  id: 5885
+  time: '2026-05-13T21:08:37.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/511
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: Names should be whatever ID you have on.
+  id: 5886
+  time: '2026-05-13T22:06:10.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/512
+- author: WazuraWasTaken
+  changes:
+    - type: Add
+      message: Ceremonial Sword and Goliath Fist for Centurion
+    - type: Add
+      message: Gladius to Loadouts
+    - type: Add
+      message: Cheaper Gladius and Longsword for Legion and Bos
+  id: 5887
+  time: '2026-05-14T00:11:10.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/483
+- author: pierow
+  changes:
+    - type: Fix
+      message: SM FotA dogtag access
+  id: 5888
+  time: '2026-05-15T00:41:20.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/516
+- author: HungryCuban
+  changes:
+    - type: Fix
+      message: Fixed RCW equipped sprite showing it wielding it-->
+  id: 5889
+  time: '2026-05-15T00:41:36.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/518
+- author: Dpellowski
+  changes:
+    - type: Fix
+      message: war
+  id: 5890
+  time: '2026-05-15T01:52:51.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/520
+- author: Vixting
+  changes:
+    - type: Remove
+      message: 'disable plant sentience '
+  id: 5891
+  time: '2026-05-15T01:53:17.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/517
+- author: NajaTheNaja
+  changes:
+    - type: Remove
+      message: sm second backpack slot
+  id: 5892
+  time: '2026-05-15T02:54:45.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/521
+- author: qevie
+  changes:
+    - type: Tweak
+      message: Changed NCRMP timelocks.
+  id: 5893
+  time: '2026-05-16T01:39:36.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/524
+- author: NajaTheNaja
+  changes:
+    - type: Add
+      message: Added SM PA 2nd bag slot
+  id: 5894
+  time: '2026-05-16T01:40:08.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/522
+- author: Oli
+  changes:
+    - type: Add
+      message: 'NCR Harness to loadout '
+    - type: Tweak
+      message: antler skull appearing in game hopefully
+  id: 5895
+  time: '2026-05-16T01:42:19.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/527
+- author: Sirius
+  changes:
+    - type: Remove
+      message: >-
+        In strict adherence to their stance on anti-proliferation and usage of
+        nuclear weaponry, the Brotherhood has elected to dismantle one of its
+        bunker's nuclear silos, as well as the warhead contained within.
+    - type: Add
+      message: >-
+        With the materials the Brotherhood has gained from the dismantling of
+        one of its Silos, it was able to construct an enclosure, provide some
+        equipment to the medical bay in the form of a handheld health analyzer
+        and a doctors syringe, as well as some equipment to the brig in the form
+        of a baton and some handcuffs.
+    - type: Add
+      message: >-
+        Timmy the Deathclaw, a mostly tamed Deathclaw, was put into the recently
+        constructed enclosure. Unfortunately, it murdered and devoured all three
+        serfs responsible for its relocation into the enclosure. This means
+        Timmy is currently in the Scribe's custody out West while they figure
+        out how to make sure Timmy can't hurt anyone else again. Expect to see
+        Timmy soon!
+  id: 5896
+  time: '2026-05-16T02:05:09.0000000+00:00'
+  url: https://github.com/Misfit-Sanctuary/nuclear-14/pull/528
